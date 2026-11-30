@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/1cbcb574-fe1f-4edd-8193-4187963666b2
-
 # 🍑 ApriGoal
 
 **A Flutter fitness & nutrition app with an AI assistant (Apri) built on Google Gemini.**
@@ -13,7 +9,7 @@ daily AI "Vision of the Day" with personal recommendations.
 
 ## Demo
 
-▶️ [Watch the demo video (docs/demo.mp4)](docs/demo.mp4)
+https://github.com/user-attachments/assets/1cbcb574-fe1f-4edd-8193-4187963666b2
 
 ## Features
 
