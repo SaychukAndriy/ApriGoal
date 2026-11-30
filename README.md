@@ -9,8 +9,6 @@ daily AI "Vision of the Day" with personal recommendations.
 
 ## Demo
 
-https://github.com/SaychukAndriy/ApriGoal/raw/main/docs/demo.mp4
-
 ▶️ [Watch the demo video (docs/demo.mp4)](docs/demo.mp4)
 
 ## Features
