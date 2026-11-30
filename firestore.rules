@@ -1,0 +1,35 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+      match /weight_log/{dayId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+      match /weightLogs/{docId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+      match /customDishes/{dishId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+      match /foodHistory/{foodId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+      match /measurements/{measurementId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+    match /logs/{userId}/daily/{dayId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    match /logs/{userId}/daily/{dayId}/meals/{mealType} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    match /goals/{userId}/items/{goalId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

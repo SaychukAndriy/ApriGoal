@@ -1,0 +1,16 @@
+[
+  {"key": "searchMyDishesHint", "uk": "Шукати мої страви", "en": "Search my dishes"},
+  {"key": "createDishTooltip", "uk": "Створити страву", "en": "Create dish"},
+  {"key": "loadErrorWithDetail", "uk": "Помилка завантаження: {error}", "en": "Load error: {error}"},
+  {"key": "loadErrorCheckInternet", "uk": "Помилка завантаження. Перевірте інтернет.", "en": "Load failed. Check your internet connection."},
+  {"key": "noDishesYet", "uk": "Ще немає страв", "en": "No dishes yet"},
+  {"key": "createFirstDishHint", "uk": "Створіть першу страву\nабо попросіть Apri", "en": "Create your first dish\nor ask Apri"},
+  {"key": "pickIngredientTitle", "uk": "Оберіть інгредієнт", "en": "Pick an ingredient"},
+  {"key": "searchTitle", "uk": "Пошук", "en": "Search"},
+  {"key": "googleSignInCancelled", "uk": "Скасовано користувачем", "en": "Cancelled by user"},
+  {"key": "copyTooManyDays", "uk": "Занадто багато днів для копіювання (макс. {max})", "en": "Too many days to copy (max. {max})"},
+  {"key": "noCalorieData", "uk": "Немає даних про калорії", "en": "No calorie data"},
+  {"key": "kcalPer100gManual", "uk": "{kcal} ккал / 100 г · вручну", "en": "{kcal} kcal / 100 g · manual"},
+  {"key": "kcalPer100gLocal", "uk": "{kcal} ккал / 100 г · локально", "en": "{kcal} kcal / 100 g · local"},
+  {"key": "oneServing", "uk": "1 порція", "en": "1 serving"}
+]

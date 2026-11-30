@@ -1,0 +1,1414 @@
+{
+  "@@locale": "en",
+  "navJournal": "Journal",
+  "navProgress": "Progress",
+  "navRecipes": "Recipes",
+  "navProfile": "Profile",
+  "settingsTitle": "Settings",
+  "messagesCard": "Messages",
+  "tipsCard": "Tips",
+  "supportServiceFullWidth": "ℹ️ Help & support",
+  "supportDialogTitle": "Help & support",
+  "supportDialogBody": "Contact support via email in the app or on the website. We reply within one business day.",
+  "ok": "OK",
+  "sectionSettings": "Settings",
+  "sectionAccount": "Account",
+  "tileProfileTitle": "Profile",
+  "tileProfileSubtitle": "Email, password, info…",
+  "tileGoalsTitle": "Goal & metrics",
+  "tileGoalsSubtitle": "Sex, birth year, goal, target weight",
+  "tileNotificationsTitle": "Tips & notifications",
+  "tileNotificationsSubtitle": "Meal tips, reminders",
+  "tileCustomSettingsTitle": "Custom settings",
+  "tileCustomSettingsSubtitle": "Daily calories, hydration…",
+  "tileAppTitle": "App",
+  "tileAppSubtitle": "Appearance & language",
+  "signOut": "Sign out",
+  "deleteAccount": "Delete account",
+  "deleteAccountConfirmTitle": "Delete account?",
+  "deleteAccountConfirmBody": "All profile data will be removed. This cannot be undone.",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "deleteAccountFailedPrefix": "Could not delete account:",
+  "deleteAccountFailedSuffix": "Try signing out and back in if much time has passed since login.",
+  "inboxTitle": "Messages",
+  "inboxPlaceholder": "Messages from ApriGoal will appear here.",
+  "tipsTitle": "Tips",
+  "tipsPlaceholder": "Short nutrition and movement tips will appear here.",
+  "appAppearanceTitle": "App",
+  "languageSectionTitle": "Interface language",
+  "languageUkrainian": "Ukrainian",
+  "languageEnglish": "English",
+  "accountDisabled": "This account has been disabled.",
+  "activityHighSubtitle": "Intense workouts 6–7 times per week.",
+  "activityHighTitle": "Active",
+  "activityLightSubtitle": "Walks, light workouts 1–3 times per week.",
+  "activityLightTitle": "Light",
+  "activityModerateSubtitle": "Workouts 3–5 times per week.",
+  "activityModerateTitle": "Moderate",
+  "activitySedentarySubtitle": "Desk job, little or no exercise.",
+  "activitySedentaryTitle": "Sedentary",
+  "activityStepSubtitle": "On average — we'll account for occasional spikes later.",
+  "activityStepTitle": "What does a typical week look like?",
+  "activityVeryHighSubtitle": "Twice daily or physically demanding work.",
+  "activityVeryHighTitle": "Athletic",
+  "alreadyRegistered": "Already registered? ",
+  "apriIntroHeader": "MEET APRI · {current} / {total}",
+  "@apriIntroHeader": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "apriIntroSlide1Body": "Tell Apri what you ate. It will find the item, confirm grams, and log it to the right meal — on the day currently open in your journal.",
+  "apriIntroSlide1Example1": "had two slices of avocado toast and an espresso",
+  "apriIntroSlide1Example2": "copy yesterday's lunch to today",
+  "apriIntroSlide1Title": "Voice or text — write like a human",
+  "apriIntroSlide2Body": "Apri scans barcodes automatically. For a plate or label, tap the capture button.",
+  "apriIntroSlide2Example1": "chocolate bar barcode",
+  "apriIntroSlide2Example2": "photo of a bowl of borscht",
+  "apriIntroSlide2Example3": "photo of a yogurt label",
+  "apriIntroSlide2Title": "Camera — plate, label, or barcode",
+  "apriIntroSlide3Body": "Apri can save your borscht recipe, add a glass of water, or log your morning weight — just say or type it.",
+  "apriIntroSlide3Example1": "create a borscht recipe: 500 g beetroot, 300 g cabbage…",
+  "apriIntroSlide3Example2": "a glass of water",
+  "apriIntroSlide3Example3": "weighed myself this morning — 65.3 kg",
+  "apriIntroSlide3Title": "Not just food — recipes, water, measurements",
+  "apriIntroSlide4Body": "If you recently logged \"pork borscht\" 250 g, next time just type \"borscht\" — Apri will use the same entry.",
+  "apriIntroSlide4Example1": "oatmeal",
+  "apriIntroSlide4Example2": "borscht again",
+  "apriIntroSlide4Title": "Journal memory — knows your habits",
+  "apriIntroSlide5Badge": "⭐ PREMIUM",
+  "apriIntroSlide5Body": "Beyond protein, fat, and carbs, fiber, sugars, sodium, and saturated fat are tracked too.",
+  "apriIntroSlide5Example1": "how much fiber is in borscht?",
+  "apriIntroSlide5Example2": "sugars in my breakfast",
+  "apriIntroSlide5Title": "Not just calories — fiber, sugars, sodium",
+  "apriIntroSlide6Badge": "👑 MAX",
+  "apriIntroSlide6Body": "Tell Apri about allergies, diet, or health conditions — it remembers across sessions and adapts its advice.",
+  "apriIntroSlide6Example1": "remember, I'm vegetarian",
+  "apriIntroSlide6Example2": "remember, I'm allergic to peanuts",
+  "apriIntroSlide6Title": "Persistent memory",
+  "apriIntroSlide7Body": "Start with anything — log your first meal or just say hello.",
+  "apriIntroSlide7Title": "You're set! Apri is waiting for you.",
+  "authErrorWithCode": "Authentication error ({code})",
+  "@authErrorWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "back": "Back",
+  "backToSignIn": "Back to sign in",
+  "begin": "Get started",
+  "birthDateStepSubtitle": "Needed for a more accurate metabolism estimate.",
+  "birthDateStepTitle": "Date of birth",
+  "bmrTdeeLine": "BMR: {bmr} kcal · TDEE ≈ {tdee} kcal",
+  "@bmrTdeeLine": {
+    "placeholders": {
+      "bmr": {
+        "type": "String"
+      },
+      "tdee": {
+        "type": "String"
+      }
+    }
+  },
+  "calculatingSubtitle": "Calculating BMR and daily target",
+  "calculatingTitle": "Building your plan",
+  "changePasswordFailedRetry": "Could not change password. Please try again.",
+  "changePasswordFailedWithCode": "Could not change password ({code})",
+  "@changePasswordFailedWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "currentWeightDialogTitle": "Current weight (kg)",
+  "dailyTargetLabel": "DAILY TARGET",
+  "datePlaceholder": "dd.mm.yyyy",
+  "done": "Done",
+  "emailAlreadyInUse": "This email is already registered.",
+  "emailNotVerifiedYet": "Email not verified yet. Check your inbox and try again.",
+  "emailSentBody": "Check {email}\nand follow the link",
+  "@emailSentBody": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "emailSentTitle": "Email sent!",
+  "enterEmail": "Enter your email.",
+  "enterName": "Enter your name.",
+  "enterValidEmail": "Enter a valid email address.",
+  "expiredActionCode": "This link has expired. Request a new email.",
+  "forgotPasswordLink": "Forgot?",
+  "forgotPasswordSubtitle": "Enter your email and we'll send a reset link",
+  "forgotPasswordTitle": "Forgot password?",
+  "fromWeight": "from {weight} kg",
+  "@fromWeight": {
+    "placeholders": {
+      "weight": {
+        "type": "String"
+      }
+    }
+  },
+  "genderFemale": "Female",
+  "genderMale": "Male",
+  "genderStepTitle": "Sex",
+  "genericErrorWithCode": "Error ({code})",
+  "@genericErrorWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "goToJournal": "Go to journal",
+  "goalGainSubtitle": "A controlled surplus for recomposition.",
+  "goalGainTitle": "Gain weight",
+  "goalLoseSubtitle": "A moderate deficit. Steady progress without burnout.",
+  "goalLoseTitle": "Lose weight",
+  "goalMaintainSubtitle": "Eat at maintenance. Track to stay on top of things.",
+  "goalMaintainTitle": "Maintain weight",
+  "goalStepTitle": "What is your main goal?",
+  "heightDialogTitle": "Height (cm)",
+  "heightWeightStepSubtitle": "Enter your numbers. You'll track weight changes in the journal.",
+  "heightWeightStepTitle": "Height and current weight",
+  "iVerified": "I've verified",
+  "invalidActionCode": "Invalid or already used link.",
+  "invalidCredential": "Invalid credentials.",
+  "invalidEmailFormat": "Invalid email format.",
+  "invalidResetLink": "Invalid password reset link.",
+  "labelConfirmPassword": "CONFIRM PASSWORD",
+  "labelCurrentWeight": "CURRENT WEIGHT",
+  "labelEmail": "EMAIL",
+  "labelHeight": "HEIGHT",
+  "labelName": "NAME",
+  "labelNewPassword": "NEW PASSWORD",
+  "labelPassword": "PASSWORD",
+  "landingBenefit1Subtitle": "Numbers from physiology, not fitness folklore.",
+  "landingBenefit1Title": "Science-based",
+  "landingBenefit2Subtitle": "Log food by text — Apri handles the rest.",
+  "landingBenefit2Title": "Apri — your AI assistant",
+  "landingBenefit3Subtitle": "Lose, maintain, or gain — change your goal whenever you need.",
+  "landingBenefit3Title": "Your pace",
+  "landingFooter": "About 2 minutes · any step can be skipped · everything can be changed later",
+  "landingRibbon": "TWO MINUTES · NOTHING EXTRA",
+  "landingTagline": "An AI companion that opens your path to health.\nWe'll tailor it to you.",
+  "landingWelcomePrefix": "Welcome to",
+  "loginSubtitle": "Let's pick up where you left off.",
+  "loginTitle": "Welcome back",
+  "macroCarbs": "CARB",
+  "macroFat": "FAT",
+  "macroGrams": "{grams}g",
+  "@macroGrams": {
+    "placeholders": {
+      "grams": {
+        "type": "String"
+      }
+    }
+  },
+  "macroProtein": "PRO",
+  "meetApri": "Meet Apri →",
+  "nameMinLength": "Name must be at least 2 characters.",
+  "nameTooLong": "Name is too long.",
+  "newPasswordSubtitle": "Create a new password for your account",
+  "newPasswordTitle": "New password",
+  "next": "Next ›",
+  "nextShort": "Next",
+  "noAccount": "No account? ",
+  "noArguments": "Missing arguments",
+  "noProductData": "No product data",
+  "operationNotAllowed": "This sign-in method is disabled in the Firebase console.",
+  "orDivider": "OR",
+  "passwordMinLength": "Password must be at least 6 characters.",
+  "passwordResetSuccess": "Password updated successfully",
+  "passwordsDoNotMatch": "Passwords do not match.",
+  "recommendedOption": "Recommended option",
+  "refreshStatusFailed": "Could not refresh status. Please try again.",
+  "registerSubtitle": "One minute and your journal is ready.",
+  "registerTitle": "Let's get started",
+  "rememberMe": "Remember me",
+  "resend": "Send again",
+  "resendWithCooldown": "Send again ({seconds}s)",
+  "@resendWithCooldown": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "resultEyebrow": "+ YOUR NUMBERS",
+  "resultFooter": "These are starting numbers. We'll adjust them after the first week — based on feedback and your journal.",
+  "resultGoalGainSubtitle": "We'll add a balanced energy surplus for gaining.",
+  "resultGoalLoseSubtitle": "We'll build your day around a gentle calorie deficit — without harsh restrictions.",
+  "resultGoalMaintainSubtitle": "We'll maintain your current weight with a clear daily guide.",
+  "resultTitle": "Here's your daily plan.",
+  "save": "Save",
+  "send": "Send",
+  "sendEmailFailedRetry": "Could not send email. Please try again.",
+  "sendEmailFailedWithCode": "Could not send email ({code})",
+  "@sendEmailFailedWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "sendVerificationFailed": "Could not send email. Try again later.",
+  "signIn": "Sign in",
+  "signInWithGoogle": "Sign in with Google",
+  "signUp": "Sign up",
+  "targetWeightDialogTitle": "Target weight (kg)",
+  "targetWeightStepSubtitle": "Target weight. Realistic beats fast.",
+  "targetWeightStepTitle": "What weight are you aiming for?",
+  "timeoutExceeded": "Request timed out",
+  "tooManyRequests": "Too many attempts. Try again later.",
+  "unitCm": "cm",
+  "unitKcal": " kcal",
+  "unitKg": "kg",
+  "unknownError": "Unknown error: {error}",
+  "@unknownError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "userNotFound": "No user found with this email.",
+  "verificationEmailResent": "Verification email sent again.",
+  "verifyEmailBodyNoEmail": "We sent an email to your inbox. Open the link in the email, then tap \"I've verified\".",
+  "verifyEmailBodyWithEmail": "We sent an email to {email}. Open the link in the email, then tap \"I've verified\".",
+  "@verifyEmailBodyWithEmail": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "verifyEmailTitle": "Verify your email",
+  "weakPassword": "Password is too weak (min. 6 characters).",
+  "weightDiffNegative": "{diff} kg",
+  "@weightDiffNegative": {
+    "placeholders": {
+      "diff": {
+        "type": "String"
+      }
+    }
+  },
+  "weightDiffPositive": "+{diff} kg",
+  "@weightDiffPositive": {
+    "placeholders": {
+      "diff": {
+        "type": "String"
+      }
+    }
+  },
+  "weightHintExample": "e.g. 71.5",
+  "wrongPassword": "Incorrect password.",
+  "activityCycling": "Cycling",
+  "activityKcalEstimate": "~{kcal} kcal",
+  "@activityKcalEstimate": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "activityRunning": "Running",
+  "activitySectionHint": "Choose an activity type and save your burn estimate.",
+  "activityStrength": "Strength",
+  "activitySwimming": "Swimming",
+  "activityTitle": "Activity",
+  "activityWalking": "Walking",
+  "activityYoga": "Yoga",
+  "add": "Add",
+  "addIngredientsHint": "Add ingredients",
+  "addMeasurementRecords": "Add measurement records",
+  "addMoreDaysForTrend": "Add measurements on another day to see trends",
+  "addPhoto": "Add photo",
+  "addToDiaryTitle": "Add to diary",
+  "addToMeal": "Add to {meal}",
+  "@addToMeal": {
+    "placeholders": {
+      "meal": {
+        "type": "String"
+      }
+    }
+  },
+  "addTooltip": "Add",
+  "addWaterTitle": "Add water",
+  "addedToDiary": "Added to diary",
+  "badge7DayStreak": "7-day streak",
+  "badgeDone": "Completed",
+  "badgeFirstEntry": "First entry",
+  "badgeFirstKilogram": "First kilogram",
+  "badgeInProgress": "In progress",
+  "badgeLocked": "Locked",
+  "badgeWaterBalance": "Water balance",
+  "badgesTab": "Badges",
+  "barcodeProductNotFound": "Product not found. Try entering it manually.",
+  "barcodeTooltip": "Barcode",
+  "biceps": "Biceps",
+  "bmi": "BMI",
+  "bmiDialogTitle": "Body mass index (BMI)",
+  "bmiFormula": "BMI = weight (kg) / height² (m)",
+  "bmiNormal": "Normal",
+  "bmiObese": "Obesity",
+  "bmiOverweight": "Overweight",
+  "bmiRangeRow": "{range} — {label}",
+  "@bmiRangeRow": {
+    "placeholders": {
+      "range": {
+        "type": "String"
+      },
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "bmiUnderweight": "Underweight",
+  "bodyMeasurements": "Body measurements",
+  "calf": "Calf",
+  "calories": "Calories",
+  "caloriesChart": "Calories",
+  "caloriesKcal": "🔥 Calories (kcal)",
+  "carbs": "Carbs",
+  "carbsG": "🌾 Carbs (g)",
+  "carbsShort": "carbs",
+  "changeQuantity": "Change amount",
+  "chest": "Chest",
+  "cholesterolMg": "Cholesterol (mg)",
+  "close": "Close",
+  "consumptionLabel": "Consumed",
+  "cookingTab": "Instructions",
+  "createCustomDish": "Create custom dish",
+  "createDishTitle": "Create dish",
+  "dataUnavailable": "Data unavailable",
+  "datePickerHelp": "Select a day",
+  "defaultDishName": "Dish",
+  "deleted": "Deleted",
+  "detailedNutrients": "Detailed nutrients",
+  "detailsTooltip": "Details",
+  "diaryToday": "Today's diary",
+  "diaryTodaySelected": "✓ Today's diary",
+  "dishNameHint": "Dish name",
+  "dishSaved": "Dish saved!",
+  "emptyMeal": "Empty for now",
+  "entrySubtitle": "{name} • {calories} kcal",
+  "@entrySubtitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "calories": {
+        "type": "String"
+      }
+    }
+  },
+  "entrySubtitleWithGrams": "{name} — {grams}g • {calories} kcal",
+  "@entrySubtitleWithGrams": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "grams": {
+        "type": "String"
+      },
+      "calories": {
+        "type": "String"
+      }
+    }
+  },
+  "fat": "Fat",
+  "fatG": "🧈 Fat (g)",
+  "fatsShort": "fat",
+  "favourites": "Favorites",
+  "fiber": "Fiber",
+  "fiberG": "Fiber (g)",
+  "foodAddedToMeal": "{name} added to {meal}",
+  "@foodAddedToMeal": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "meal": {
+        "type": "String"
+      }
+    }
+  },
+  "foodAdditivesTab": "FOOD ADDITIVES",
+  "frequentSearches": "Most frequent",
+  "friendFallback": "friend",
+  "goal": "Goal",
+  "gotIt": "Got it",
+  "gramsLabel": "Grams",
+  "height": "Height",
+  "heightValue": "{value} cm",
+  "@heightValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "hips": "Hips",
+  "howManyGrams": "How many grams to add?",
+  "ingredientLine": "{grams}g · {kcal} kcal",
+  "@ingredientLine": {
+    "placeholders": {
+      "grams": {
+        "type": "String"
+      },
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "ingredients": "Ingredients",
+  "ingredientsTab": "Ingredients",
+  "kcalPer100g": "{kcal} kcal / 100 g",
+  "@kcalPer100g": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "kcalPerServing": "{calories} kcal / serving",
+  "@kcalPerServing": {
+    "placeholders": {
+      "calories": {
+        "type": "String"
+      }
+    }
+  },
+  "kcalRing": "{consumed} / {limit} kcal",
+  "@kcalRing": {
+    "placeholders": {
+      "consumed": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "kcalShort": "kcal",
+  "kcalValue": "{value} kcal",
+  "@kcalValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "logParameters": "Log parameters",
+  "logViaApri": "Log via Apri",
+  "logViaApriSubtitle": "Photo and AI estimate",
+  "logWeight": "Log weight",
+  "logWeightManual": "Enter weight manually",
+  "macroCarbsInfo": "The recommended target comes from your profile (users/targetCarbsG).",
+  "macroCarbsShort": "CARB",
+  "macroCarbsTitle": "Carbs",
+  "macroFatInfo": "The recommended target comes from your profile (users/targetFatG).",
+  "macroFatShort": "FAT",
+  "macroFatTitle": "Fat",
+  "macroProteinInfo": "The recommended target comes from your profile (users/targetProteinG).",
+  "macroProteinShort": "PROT",
+  "macroProteinTitle": "Protein",
+  "macroRow": "{label}: {current}/{goal}g",
+  "@macroRow": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "current": {
+        "type": "String"
+      },
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "macroValue": "{label}: {value} g",
+  "@macroValue": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "mainNutrients": "Main nutrients",
+  "manualEntry": "Log values",
+  "manualEntryTitle": "Log values",
+  "mealBreakfast": "Breakfast",
+  "mealDinner": "Dinner",
+  "mealLunch": "Lunch",
+  "mealSnack": "Snack",
+  "mealSnack2": "Second snack",
+  "mealSnack3": "Third snack",
+  "mealTypeLabel": "Meal",
+  "mealsSectionTitle": "Meals",
+  "measurementsSection": "Measurements",
+  "myDishes": "My dishes",
+  "myDishesSelected": "✓ My dishes",
+  "myMetrics": "My metrics",
+  "myProgress": "My progress",
+  "neck": "Neck",
+  "newGramsTitle": "New grams",
+  "noCaloriesPer100g": "No calorie data per 100 g",
+  "noSavedDishes": "No saved dishes in your journal yet.",
+  "notEnoughChartData": "Not enough data for chart",
+  "notEnoughData": "Not enough data",
+  "nothingFound": "Nothing found",
+  "nutritionPer100g": "Nutrition (per 100 g)",
+  "nutritionalValueTab": "NUTRITION FACTS",
+  "parametersUpdated": "Parameters updated successfully!",
+  "period30d": "30d",
+  "period7d": "7d",
+  "period90d": "90d",
+  "periodAll": "All",
+  "potassiumMg": "Potassium (mg)",
+  "productOrDishNameHint": "Product or dish name",
+  "productsMinChars": "Enter at least 2 characters to search Open Food Facts.",
+  "protein": "Protein",
+  "proteinG": "🥩 Protein (g)",
+  "proteinsShort": "protein",
+  "quantity": "Amount",
+  "quantityUpdated": "Amount updated",
+  "quickAdd": "Add",
+  "quickApri": "Apri",
+  "quickBarcode": "Barcode",
+  "quickPhoto": "Photo",
+  "recentSearches": "Recent searches",
+  "recipeMacrosLine": "{calories} kcal per serving · P {protein} g · F {fat} g · C {carbs} g",
+  "@recipeMacrosLine": {
+    "placeholders": {
+      "calories": {
+        "type": "String"
+      },
+      "protein": {
+        "type": "String"
+      },
+      "fat": {
+        "type": "String"
+      },
+      "carbs": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeNotFound": "Recipe not found",
+  "recipeTitle": "Recipe",
+  "retry": "Retry",
+  "returnToToday": "Return to today",
+  "saturatedFatG": "Saturated fat (g)",
+  "saveDish": "Save dish",
+  "saveMeasurements": "Save measurements",
+  "saveMeasurementsFailed": "Could not save measurements. Please try again.",
+  "saveTo": "Save to",
+  "saveWorkout": "Save workout",
+  "saved": "Saved",
+  "savedExclamation": "Saved!",
+  "searchEmptyHint": "Start searching or pick a product on other tabs.",
+  "searchHint": "Search products, dishes, recipes...",
+  "selectActivity": "Select an activity",
+  "serving100g": "100 g",
+  "serving100ml": "100 ml",
+  "serving10g": "10 g",
+  "serving150g": "150 g",
+  "serving200g": "200 g",
+  "serving250g": "250 g",
+  "serving250ml": "250 ml",
+  "serving50g": "50 g",
+  "serving50ml": "50 ml",
+  "serving5g": "5 g",
+  "servingEggLarge70": "large (70 g)",
+  "servingEggPiece55": "piece (55 g)",
+  "servingGlass200": "glass (200 ml)",
+  "servingHandful30": "handful (30 g)",
+  "servingPiece150": "piece (150 g)",
+  "servingPortion100": "serving (100 g)",
+  "servingPortion150": "serving (150 g)",
+  "servingPortion200": "serving (200 g)",
+  "servingPortion50": "serving (50 g)",
+  "servingRecipePortion": "recipe serving",
+  "servingSlice20": "slice (20 g)",
+  "servingSlice30": "slice (30 g)",
+  "servingSlice50": "slice (50 g)",
+  "servingUnitG": "g",
+  "servingUnitMl": "ml",
+  "servingsCount": "Number of servings:",
+  "servingsShort": "serv.",
+  "sodiumMg": "Sodium (mg)",
+  "statisticsTab": "Statistics",
+  "sugarG": "Sugar (g)",
+  "tabAll": "All",
+  "tabDishes": "Dishes",
+  "tabProducts": "Products",
+  "tabRecipes": "Recipes",
+  "tapToUpdate": "Tap to update",
+  "todayShort": "Today",
+  "totalDishWeight": "g — total dish weight",
+  "unitG": "g",
+  "unitGram": "g",
+  "unitL": "L",
+  "unitLabel": "Unit",
+  "unitMl": "ml",
+  "unitPiece": "piece",
+  "unitServing": "serving",
+  "userNotAuthorized": "User is not signed in",
+  "waist": "Waist",
+  "waterAdd250": "+250 ml",
+  "waterAdd500": "+500 ml",
+  "waterChart": "Water",
+  "waterProgress": "{percent}% of goal · {ml} ml",
+  "@waterProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      },
+      "ml": {
+        "type": "String"
+      }
+    }
+  },
+  "waterTitle": "Water",
+  "weekdayFri": "Fri",
+  "weekdayMon": "Mon",
+  "weekdaySat": "Sat",
+  "weekdaySun": "Sun",
+  "weekdayThu": "Thu",
+  "weekdayTue": "Tue",
+  "weekdayWed": "Wed",
+  "weight": "Weight",
+  "weightExample": "For example 72.5",
+  "weightKgTitle": "Weight, kg",
+  "weightValue": "{value} kg",
+  "@weightValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "yourBmi": "Your BMI: {value} — {label}",
+  "@yourBmi": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "barcodeScannerHint": "Point the camera at the barcode",
+  "barcodeScannerTitle": "Barcode scanning",
+  "createGoalDeadline": "Deadline",
+  "createGoalDescriptionLabel": "Description",
+  "createGoalNameLabel": "Name",
+  "createGoalSubmit": "Create goal",
+  "createGoalTargetLabel": "Target value",
+  "createGoalTitle": "New goal",
+  "createGoalTypeCalories": "Kcal",
+  "createGoalTypeCustom": "Custom",
+  "createGoalTypeWater": "Water",
+  "createGoalTypeWeight": "Weight",
+  "createGoalTypeWorkout": "Workout",
+  "createGoalUnitCustom": "units",
+  "createGoalUnitGlasses": "glasses",
+  "createGoalUnitKcal": "kcal",
+  "createGoalUnitKg": "kg",
+  "createGoalUnitLabel": "Units",
+  "createGoalUnitTimes": "times",
+  "createGoalValidation": "Fill in the name and target",
+  "foodDetailAdd": "Add",
+  "foodDetailAddIngredient": "Add ingredient",
+  "foodDetailAddIngredientRequired": "Add at least one ingredient.",
+  "foodDetailAddToJournal": "✓ Add to journal",
+  "foodDetailAddedToJournal": "Added to journal",
+  "foodDetailAmountLabel": "Amount",
+  "foodDetailCancel": "Cancel",
+  "foodDetailCarbs": "🌾 Carbs",
+  "foodDetailCheckIngredients": "Check ingredient names and grams.",
+  "foodDetailChooseMeal": "Choose a meal",
+  "foodDetailDateTimeFormat": "{day} {month} {year} · {time}",
+  "@foodDetailDateTimeFormat": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      },
+      "year": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "foodDetailEdit": "Edit",
+  "foodDetailEnergyTitle": "Energy",
+  "foodDetailFat": "🧈 Fat",
+  "foodDetailFavouriteUpdateFailed": "Could not update favorites",
+  "foodDetailGramsDialogTitle": "Grams: {name}",
+  "@foodDetailGramsDialogTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "foodDetailGramsLabel": "Grams",
+  "foodDetailGramsSuffix": "g",
+  "foodDetailIngredientGrams": "{grams} g",
+  "@foodDetailIngredientGrams": {
+    "placeholders": {
+      "grams": {
+        "type": "String"
+      }
+    }
+  },
+  "foodDetailIngredientsSaved": "Ingredients saved!",
+  "foodDetailIngredientsTitle": "Ingredients",
+  "foodDetailKcalGoal": "/ {goal} kcal",
+  "@foodDetailKcalGoal": {
+    "placeholders": {
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "foodDetailKcalValue": "{value} kcal",
+  "@foodDetailKcalValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "foodDetailMealBreakfast": "Breakfast",
+  "foodDetailMealChosenAfterAdd": "Meal is chosen after tapping \"Add to journal\".",
+  "foodDetailMealDinner": "Dinner",
+  "foodDetailMealLunch": "Lunch",
+  "foodDetailMealSnack": "Snack",
+  "foodDetailNoIngredientsYet": "No ingredients yet. Tap \"Edit\" to add.",
+  "foodDetailNoMacroData": "No macro data for the chart",
+  "foodDetailNutrientsTitle": "Nutrients",
+  "foodDetailProtein": "🥩 Protein",
+  "foodDetailSave": "Save",
+  "foodDetailSourceApriCreated": "Created in Apri",
+  "foodDetailSourceCustom": "My dish",
+  "foodDetailSourceLocal": "Local database",
+  "foodDetailSourceManual": "Manual",
+  "foodDetailSourceRecipe": "ApriGoal recipe",
+  "geminiErrorGeneric": "Something went wrong. Try again.",
+  "geminiErrorNoNetwork": "No internet connection.",
+  "geminiErrorRateLimit": "Too many requests. Wait a minute and try again.",
+  "goalsDelete": "Delete",
+  "goalsEmptyActive": "Add your first goal (+)",
+  "goalsEmptyCompleted": "No completed goals",
+  "goalsErrorPrefix": "Error: {error}",
+  "@goalsErrorPrefix": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "goalsMarkDone": "Done",
+  "goalsProgress": "{current} / {target} {unit}",
+  "@goalsProgress": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "goalsScreenTitle": "SMART goals",
+  "goalsTabActive": "Active",
+  "goalsTabCompleted": "Completed",
+  "monthApril": "April",
+  "monthAugust": "August",
+  "monthDecember": "December",
+  "monthFebruary": "February",
+  "monthJanuary": "January",
+  "monthJuly": "July",
+  "monthJune": "June",
+  "monthMarch": "March",
+  "monthMay": "May",
+  "monthNovember": "November",
+  "monthOctober": "October",
+  "monthSeptember": "September",
+  "notificationChannelWater": "Water",
+  "notificationChannelWaterDesc": "Reminders to drink water",
+  "notificationChannelWeight": "Weight",
+  "notificationChannelWeightDesc": "Weekly weigh-in",
+  "notificationChannelWorkout": "Workout",
+  "notificationChannelWorkoutDesc": "Workout reminders",
+  "notificationTestBody": "If you see this — local notifications work! 🎉",
+  "notificationTestTitle": "Aprigoal test",
+  "notificationWaterBody": "Don't forget to drink water 💧",
+  "notificationWaterTitle": "Time for water",
+  "notificationWeightBody": "Time to weigh in ⚖️",
+  "notificationWeightTitle": "Weight",
+  "notificationWorkoutBody": "Time to move 🏋️",
+  "notificationWorkoutTitle": "Workout",
+  "notificationsDailyAt": "Daily at {time}",
+  "@notificationsDailyAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsTestButton": "Test notification",
+  "notificationsTestSent": "Sent!",
+  "notificationsWaterReminder": "Water reminder",
+  "notificationsWaterTime": "Water time",
+  "notificationsWeightMonday": "Weigh-in every Monday at 09:00",
+  "notificationsWorkoutReminder": "Workout reminder",
+  "notificationsWorkoutTime": "Workout time",
+  "profileActivityHighSubtitle": "Intense workouts 6–7 times per week.",
+  "profileActivityHighTitle": "Active",
+  "profileActivityLightSubtitle": "Walks, light workouts 1–3 times per week.",
+  "profileActivityLightTitle": "Light",
+  "profileActivityModerateSubtitle": "Workouts 3–5 times per week.",
+  "profileActivityModerateTitle": "Moderate",
+  "profileActivitySedentarySubtitle": "Desk job, little or no exercise.",
+  "profileActivitySedentaryTitle": "Sedentary",
+  "profileActivityVeryHighSubtitle": "Twice daily or physical labor.",
+  "profileActivityVeryHighTitle": "Athletic",
+  "profileCustomKcalLabel": "Daily calorie target, kcal",
+  "profileCustomKcalValidation": "Enter daily calorie target (800–8000)",
+  "profileCustomSave": "Save",
+  "profileCustomSaved": "Saved",
+  "profileCustomSettingsTitle": "Custom settings",
+  "profileCustomWaterHelper": "For example 2000 ml",
+  "profileCustomWaterLabel": "Water goal, ml per day",
+  "profileCustomWaterValidation": "Water goal: 500–6000 ml",
+  "profileEditEmailHelper": "Email change coming soon in the app",
+  "profileEditEmailLabel": "Email",
+  "profileEditNameLabel": "Name",
+  "profileEditSave": "Save",
+  "profileEditSaved": "Saved",
+  "profileEditTitle": "Profile",
+  "profileGoalsActivityLevel": "Activity level",
+  "profileGoalsBirthDate": "Date of birth",
+  "profileGoalsCurrentWeight": "Current weight",
+  "profileGoalsCurrentWeightDialog": "Current weight (kg)",
+  "profileGoalsEstimatedNorm": "Estimated target now: {kcal} kcal",
+  "@profileGoalsEstimatedNorm": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "profileGoalsFemale": "Female",
+  "profileGoalsGainWeight": "Gain weight",
+  "profileGoalsGender": "Sex",
+  "profileGoalsHeight": "Height",
+  "profileGoalsHeightDialog": "Height (cm)",
+  "profileGoalsHeightValue": "{value} cm",
+  "@profileGoalsHeightValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "profileGoalsHeightWeight": "Height and weight",
+  "profileGoalsLoseWeight": "Lose weight",
+  "profileGoalsMainGoal": "Main goal",
+  "profileGoalsMaintain": "Maintain weight",
+  "profileGoalsMale": "Male",
+  "profileGoalsPickDate": "Select date",
+  "profileGoalsPreferNotSay": "Prefer not to say",
+  "profileGoalsSave": "Save",
+  "profileGoalsSavedNorm": "Saved. New target: {kcal} kcal/day",
+  "@profileGoalsSavedNorm": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "profileGoalsTargetWeight": "Target weight",
+  "profileGoalsTargetWeightDialog": "Target weight (kg)",
+  "profileGoalsTitle": "Goal and parameters",
+  "profileGoalsWeightValue": "{value} kg",
+  "@profileGoalsWeightValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "profileNotificationsTitle": "Tips and notifications",
+  "recipesCatalogBakedSalmon": "Baked salmon",
+  "recipesCatalogBorscht": "Ukrainian borscht",
+  "recipesCatalogBuckwheatVeg": "Buckwheat with vegetables",
+  "recipesCatalogCaesarSalad": "Caesar salad",
+  "recipesCatalogCheeseVarenyky": "Cheese varenyky",
+  "recipesCatalogChickenBulgur": "Chicken breast with bulgur",
+  "recipesCatalogGrilledChicken": "Grilled chicken breast",
+  "recipesCatalogKcalTime": "{kcal} kcal · {time}",
+  "@recipesCatalogKcalTime": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "recipesCatalogOatmealBerries": "Oatmeal with berries",
+  "recipesCatalogSyrniki": "Syrniki with yogurt",
+  "recipesCatalogVeggieOmelet": "Vegetable omelet",
+  "recipesComingSoon": "Recipe will be available soon",
+  "recipesFavourites": "Favorites",
+  "recipesFilterAll": "All",
+  "recipesFilterDishes": "Dishes",
+  "recipesFilterMine": "Mine",
+  "recipesFilterProducts": "Products",
+  "recipesFrequentSearches": "Frequent searches",
+  "recipesNothingFound": "Nothing found",
+  "recipesRecentSearches": "Recent searches",
+  "recipesScreenTitle": "Nutrition",
+  "recipesSearchHint": "Search products, dishes...",
+  "recipesTabMyDishes": "My dishes",
+  "recipesTabRecipes": "Recipes",
+  "visionAddFoodButton": "+ Add",
+  "visionAddFoodFailedGeneric": "Could not log dish — clarify name and calories.",
+  "visionAddFoodFailedNamed": "Couldn't find \"{food}\" and no valid data to log. Try \"Recipes\" or add calories.",
+  "@visionAddFoodFailedNamed": {
+    "placeholders": {
+      "food": {
+        "type": "String"
+      }
+    }
+  },
+  "visionAskGramsDefault": "Please say how many grams or portions — a number or \"plate\", \"serving\", \"glass\".",
+  "visionAskGramsFood": "How many grams of \"{food}\" did you eat? A number is fine.",
+  "@visionAskGramsFood": {
+    "placeholders": {
+      "food": {
+        "type": "String"
+      }
+    }
+  },
+  "visionAskGramsGeneric": "How many grams or what portion? Enter a number or \"plate\", \"serving\".",
+  "visionAskGramsQuestion": "How many grams of {food} did you eat?",
+  "@visionAskGramsQuestion": {
+    "placeholders": {
+      "food": {
+        "type": "String"
+      }
+    }
+  },
+  "visionCamera": "Camera",
+  "visionClipboardEmpty": "(Message with no text)",
+  "visionClipboardPhoto": "(Photo)",
+  "visionClose": "Close",
+  "visionConfirmCancelled": "OK, I won't log it.",
+  "visionCopied": "Copied",
+  "visionCopy": "Copy",
+  "visionCopyMealFailed": "Could not copy the meal. Check dates and meal name.",
+  "visionCopyMealRange": "Copied {meal} from {sourceDate} to {days} days ({fromDate} — {toDate}, {perDay} items/day, {mode}).",
+  "@visionCopyMealRange": {
+    "placeholders": {
+      "meal": {
+        "type": "String"
+      },
+      "sourceDate": {
+        "type": "String"
+      },
+      "days": {
+        "type": "String"
+      },
+      "fromDate": {
+        "type": "String"
+      },
+      "toDate": {
+        "type": "String"
+      },
+      "perDay": {
+        "type": "String"
+      },
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "visionCopyMealSingle": "{verb} {meal} from {sourceDate} to {targetDate} ({count} {countLabel}).",
+  "@visionCopyMealSingle": {
+    "placeholders": {
+      "verb": {
+        "type": "String"
+      },
+      "meal": {
+        "type": "String"
+      },
+      "sourceDate": {
+        "type": "String"
+      },
+      "targetDate": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      },
+      "countLabel": {
+        "type": "String"
+      }
+    }
+  },
+  "visionCopyMealSourceEmpty": "No entries in {meal} on {date} — nothing to copy.",
+  "@visionCopyMealSourceEmpty": {
+    "placeholders": {
+      "meal": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "visionCopyModeAppend": "append",
+  "visionCopyModeReplace": "replace",
+  "visionCopyVerbAppend": "Added",
+  "visionCopyVerbReplace": "Set",
+  "visionCreateDishFailed": "Could not create dish — check ingredients and amounts.",
+  "visionCreateDishNeedIngredients": "Dish name and ingredients with grams are required.",
+  "visionDefaultDishName": "Dish",
+  "visionDefaultFoodName": "this food",
+  "visionDefaultPhotoFoodName": "Food from photo",
+  "visionDisclaimer": "Apri is an AI assistant. It can make mistakes. Advice does not replace medical consultation.",
+  "visionDishCreatedGeneric": "Dish created!",
+  "visionDishCreatedNamed": "Dish \"{name}\" created!",
+  "@visionDishCreatedNamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "visionDishSavedGeneric": "Dish saved to \"My dishes\".",
+  "visionDishSavedNamed": "Dish \"{name}\" saved to \"My dishes\".",
+  "@visionDishSavedNamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "visionEdit": "Edit",
+  "visionErrorBadDate": "Could not parse the date. Enter DD.MM.YYYY or \"today\" / \"yesterday\".",
+  "visionErrorBadOffset": "Invalid day offset.",
+  "visionErrorDuringRecord": "Error while logging. Try again.",
+  "visionErrorEmptyModelResponse": "Empty response from the model",
+  "visionErrorFutureDate": "Date cannot be in the future. Choose today, yesterday, or a past date.",
+  "visionErrorMissingApiKey": "Add GEMINI_API_KEY via --dart-define=GEMINI_API_KEY=...",
+  "visionErrorNoMetrics": "No measurements to save. Add at least one value.",
+  "visionErrorNotAuthorized": "User is not signed in",
+  "visionErrorRecordFoodNamed": "Could not log \"{food}\" with this data. Check the database or calories.",
+  "@visionErrorRecordFoodNamed": {
+    "placeholders": {
+      "food": {
+        "type": "String"
+      }
+    }
+  },
+  "visionErrorRecordGeneric": "Could not log — clarify the name or add the dish in \"Recipes\".",
+  "visionErrorSaveDataFailed": "Could not save data. Try again.",
+  "visionErrorUnsupportedFunction": "Function is not supported.",
+  "visionFoodAddedToJournal": "{name} added to your journal!",
+  "@visionFoodAddedToJournal": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "visionFoodNotFoundGeneric": "Couldn't find this dish. Add it manually or via \"Recipes\".",
+  "visionFoodNotFoundNamed": "Couldn't find \"{food}\" in your dishes or database. Try clarifying the name or \"Recipes\".",
+  "@visionFoodNotFoundNamed": {
+    "placeholders": {
+      "food": {
+        "type": "String"
+      }
+    }
+  },
+  "visionGallery": "Gallery",
+  "visionGramsValue": "{value} g",
+  "@visionGramsValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "visionHeaderSubtitle": "AI assistant",
+  "visionImageCuePhoto": "photo",
+  "visionInputHint": "Message Apri...",
+  "visionKcalValue": "{value} kcal",
+  "@visionKcalValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "visionMealGramsLine": "{meal}  •  {grams} g",
+  "@visionMealGramsLine": {
+    "placeholders": {
+      "meal": {
+        "type": "String"
+      },
+      "grams": {
+        "type": "String"
+      }
+    }
+  },
+  "visionMeasurementLabelBiceps": "biceps circumference",
+  "visionMeasurementLabelCalf": "calf circumference",
+  "visionMeasurementLabelChest": "chest circumference",
+  "visionMeasurementLabelGeneric": "measurement",
+  "visionMeasurementLabelHips": "hip circumference",
+  "visionMeasurementLabelNeck": "neck circumference",
+  "visionMeasurementLabelWaist": "waist circumference",
+  "visionMeasurementLabelWeight": "weight",
+  "visionMeasurementSaveFailed": "Could not save measurement.",
+  "visionMeasurementSavedLabel": "Saved {label}: {value}{unit}",
+  "@visionMeasurementSavedLabel": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "visionMeasurementsSaved": "✓ Saved for {date}: {details}.",
+  "@visionMeasurementsSaved": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "visionMetricBiceps": "biceps {value} cm",
+  "@visionMetricBiceps": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "visionMetricCalf": "calf {value} cm",
+  "@visionMetricCalf": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "visionMetricChest": "chest {value} cm",
+  "@visionMetricChest": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "visionMetricHips": "hips {value} cm",
+  "@visionMetricHips": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "visionMetricNeck": "neck {value} cm",
+  "@visionMetricNeck": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "visionMetricWaist": "waist {value} cm",
+  "@visionMetricWaist": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "visionMetricWeight": "weight {value} kg",
+  "@visionMetricWeight": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "visionNo": "No",
+  "visionNoPendingConfirmation": "No pending confirmation.",
+  "visionPhotoAnalysisTitle": "Photo analysis",
+  "visionPhotoFoodMacrosLine": "~{grams} g  •  {calories} kcal",
+  "@visionPhotoFoodMacrosLine": {
+    "placeholders": {
+      "grams": {
+        "type": "String"
+      },
+      "calories": {
+        "type": "String"
+      }
+    }
+  },
+  "visionPosPerDay": "items/day",
+  "visionPositionSingular": "item",
+  "visionPositionsPlural": "items",
+  "visionQuickChipAnalyzeDay": "Analyze my day",
+  "visionQuickChipAteEggBreakfast": "I had eggs for breakfast",
+  "visionQuickChipCopyYesterdayBreakfast": "Copy yesterday's breakfast",
+  "visionQuickChipLunchSuggestion": "What should I eat for lunch?",
+  "visionQuickChipWeighedMorning": "I weighed myself this morning",
+  "visionRecordToJournal": "Log to journal",
+  "visionRecordedFoodEnjoy": "Logged \"{food}\" to {meal} — enjoy!",
+  "@visionRecordedFoodEnjoy": {
+    "placeholders": {
+      "food": {
+        "type": "String"
+      },
+      "meal": {
+        "type": "String"
+      }
+    }
+  },
+  "visionRecordedFoodGrams": "Logged \"{food}\" to {meal} — {grams} g.",
+  "@visionRecordedFoodGrams": {
+    "placeholders": {
+      "food": {
+        "type": "String"
+      },
+      "meal": {
+        "type": "String"
+      },
+      "grams": {
+        "type": "String"
+      }
+    }
+  },
+  "visionRecordedToJournal": "Logged to your journal.",
+  "visionSaveFailedShort": "Could not save.",
+  "visionSavedShort": "✓ Saved.",
+  "visionSavedToJournal": "✅ Logged to journal!",
+  "visionSavedToMyDishes": "Saved to \"My dishes\"",
+  "visionSettingsSoon": "Settings — coming soon",
+  "visionSpeakNow": "Speak…",
+  "visionSpeechUnavailable": "Speech recognition is unavailable",
+  "visionTodayStats": "Today's stats: {calories} kcal of about {target} kcal (about {left} kcal left). Protein ~{protein} g, fat ~{fat} g, carbs ~{carbs} g.",
+  "@visionTodayStats": {
+    "placeholders": {
+      "calories": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      },
+      "left": {
+        "type": "String"
+      },
+      "protein": {
+        "type": "String"
+      },
+      "fat": {
+        "type": "String"
+      },
+      "carbs": {
+        "type": "String"
+      }
+    }
+  },
+  "visionTypingAnalyzingDiet": "Apri is analyzing your diet...",
+  "visionTypingCountingCalories": "Apri is counting calories...",
+  "visionTypingDefault": "Apri is typing a reply...",
+  "visionTypingRecordingJournal": "Apri is logging to your journal...",
+  "visionTypingSearchingRecipes": "Apri is searching for recipes...",
+  "visionUnknownConfirmationType": "Unknown confirmation type.",
+  "visionWelcomeMessage": "Hi! I'm Apri — I help with nutrition and your journal. Tell me what you ate today or ask about calories and weight.\n\nReminder: I can make mistakes; health decisions belong with your doctor.",
+  "visionYes": "Yes",
+  "searchMyDishesHint": "Search my dishes",
+  "createDishTooltip": "Create dish",
+  "loadErrorWithDetail": "Load error: {error}",
+  "@loadErrorWithDetail": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "loadErrorCheckInternet": "Load failed. Check your internet connection.",
+  "noDishesYet": "No dishes yet",
+  "createFirstDishHint": "Create your first dish\nor ask Apri",
+  "pickIngredientTitle": "Pick an ingredient",
+  "searchTitle": "Search",
+  "googleSignInCancelled": "Cancelled by user",
+  "copyTooManyDays": "Too many days to copy (max. {max})",
+  "@copyTooManyDays": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "noCalorieData": "No calorie data",
+  "kcalPer100gManual": "{kcal} kcal / 100 g · manual",
+  "@kcalPer100gManual": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "kcalPer100gLocal": "{kcal} kcal / 100 g · local",
+  "@kcalPer100gLocal": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "oneServing": "1 serving"
+}

@@ -1,0 +1,1414 @@
+{
+  "@@locale": "uk",
+  "navJournal": "Щоденник",
+  "navProgress": "Прогрес",
+  "navRecipes": "Рецепти",
+  "navProfile": "Профіль",
+  "settingsTitle": "Налаштування",
+  "messagesCard": "Повідомлення",
+  "tipsCard": "Поради",
+  "supportServiceFullWidth": "ℹ️ Довідкова служба",
+  "supportDialogTitle": "Довідкова служба",
+  "supportDialogBody": "Зв'яжіться з підтримкою через email у застосунку або на сайті. Ми відповімо протягом робочого дня.",
+  "ok": "OK",
+  "sectionSettings": "Налаштування",
+  "sectionAccount": "Акаунт",
+  "tileProfileTitle": "Профіль",
+  "tileProfileSubtitle": "Електронна адреса, зміна пароля, інфо…",
+  "tileGoalsTitle": "Ціль і параметри",
+  "tileGoalsSubtitle": "Стать, рік народження, ціль, цільова вага",
+  "tileNotificationsTitle": "Поради та сповіщення",
+  "tileNotificationsSubtitle": "Поради в раціоні, сповіщення",
+  "tileCustomSettingsTitle": "Власні налаштування",
+  "tileCustomSettingsSubtitle": "Добова норма калорій, питний режим, б…",
+  "tileAppTitle": "Застосунок",
+  "tileAppSubtitle": "Вигляд і мова",
+  "signOut": "Вийти",
+  "deleteAccount": "Видалити акаунт",
+  "deleteAccountConfirmTitle": "Видалити акаунт?",
+  "deleteAccountConfirmBody": "Усі дані профілю будуть видалені. Цю дію не можна скасувати.",
+  "cancel": "Скасувати",
+  "delete": "Видалити",
+  "deleteAccountFailedPrefix": "Не вдалося видалити акаунт:",
+  "deleteAccountFailedSuffix": "Спробуйте вийти й увійти знову, якщо минуло багато часу.",
+  "inboxTitle": "Повідомлення",
+  "inboxPlaceholder": "Тут з'являтимуться повідомлення від ApriGoal.",
+  "tipsTitle": "Поради",
+  "tipsPlaceholder": "Короткі поради щодо раціону та руху з'являться тут.",
+  "appAppearanceTitle": "Застосунок",
+  "languageSectionTitle": "Мова інтерфейсу",
+  "languageUkrainian": "Українська",
+  "languageEnglish": "English",
+  "accountDisabled": "Обліковий запис вимкнено.",
+  "activityHighSubtitle": "Інтенсивні тренування 6–7 разів на тиждень.",
+  "activityHighTitle": "Активний",
+  "activityLightSubtitle": "Прогулянки, легкі тренування 1–3 рази на тиждень.",
+  "activityLightTitle": "Легкий",
+  "activityModerateSubtitle": "Тренування 3–5 разів на тиждень.",
+  "activityModerateTitle": "Помірний",
+  "activitySedentarySubtitle": "Офіс, тренувань мало або немає.",
+  "activitySedentaryTitle": "Сидячий",
+  "activityStepSubtitle": "В середньому — окремі сплески врахуємо потім.",
+  "activityStepTitle": "Який ваш типовий тиждень?",
+  "activityVeryHighSubtitle": "Двічі на день або фізична робота.",
+  "activityVeryHighTitle": "Спортивний",
+  "alreadyRegistered": "Вже зареєстровані? ",
+  "apriIntroHeader": "ЗНАЙОМСТВО З APRI · {current} / {total}",
+  "apriIntroSlide1Body": "Скажіть Apri, що ви їли. Вона знайде продукт, уточнить грами і запише в потрібний прийом їжі — у день, що зараз відкритий у щоденнику.",
+  "apriIntroSlide1Example1": "зʼїла дві скибки хліба з авокадо і еспресо",
+  "apriIntroSlide1Example2": "скопіюй вчорашній обід на сьогодні",
+  "apriIntroSlide1Title": "Голос або текст — пишіть як людині",
+  "apriIntroSlide2Body": "Apri ловить штрих-код автоматично. Для тарілки чи етикетки натисніть кнопку знімки.",
+  "apriIntroSlide2Example1": "штрих-код шоколадки",
+  "apriIntroSlide2Example2": "фото тарілки борщу",
+  "apriIntroSlide2Example3": "фото етикетки йогурту",
+  "apriIntroSlide2Title": "Камера — тарілка, етикетка або штрих-код",
+  "apriIntroSlide3Body": "Apri збереже ваш рецепт борщу, додасть склянку води чи зафіксує ранкову вагу — просто скажіть або напишіть.",
+  "apriIntroSlide3Example1": "створи рецепт борщу: 500 г буряка, 300 г капусти…",
+  "apriIntroSlide3Example2": "склянка води",
+  "apriIntroSlide3Example3": "вранці зважився — 65.3 кг",
+  "apriIntroSlide3Title": "Не лише їжа — рецепти, вода, заміри",
+  "apriIntroSlide4Body": "Якщо ви нещодавно записали «борщ зі свининою» 250 г, наступного разу достатньо написати просто «борщ» — Apri візьме той самий варіант.",
+  "apriIntroSlide4Example1": "вівсянка",
+  "apriIntroSlide4Example2": "знов борщ",
+  "apriIntroSlide4Title": "Памʼять щоденника — знає ваші звички",
+  "apriIntroSlide5Badge": "⭐ PREMIUM",
+  "apriIntroSlide5Body": "Окрім білків, жирів і вуглеводів рахуються клітковина, цукри, натрій і насичені жири.",
+  "apriIntroSlide5Example1": "скільки клітковини в борщі?",
+  "apriIntroSlide5Example2": "цукри в моєму сніданку",
+  "apriIntroSlide5Title": "Не лише калорії — клітковина, цукри, натрій",
+  "apriIntroSlide6Badge": "👑 MAX",
+  "apriIntroSlide6Body": "Розкажіть Apri про алергії, дієту або стани здоровʼя — вона памʼятатиме між сесіями і адаптуватиме поради.",
+  "apriIntroSlide6Example1": "запамʼятай, я вегетаріанка",
+  "apriIntroSlide6Example2": "запамʼятай, у мене алергія на арахіс",
+  "apriIntroSlide6Title": "Постійна памʼять",
+  "apriIntroSlide7Body": "Починайте з будь-чого — запишіть перший прийом їжі або просто привітайтесь.",
+  "apriIntroSlide7Title": "Готово! Apri чекає на вас.",
+  "authErrorWithCode": "Помилка авторизації ({code})",
+  "back": "Назад",
+  "backToSignIn": "Повернутись до входу",
+  "begin": "Почати",
+  "birthDateStepSubtitle": "Потрібна для точнішої оцінки метаболізму.",
+  "birthDateStepTitle": "Дата народження",
+  "bmrTdeeLine": "BMR: {bmr} ккал · TDEE ≈ {tdee} ккал",
+  "calculatingSubtitle": "Обчислюємо BMR та добову ціль",
+  "calculatingTitle": "Розраховуємо план",
+  "changePasswordFailedRetry": "Не вдалося змінити пароль. Спробуйте ще раз.",
+  "changePasswordFailedWithCode": "Не вдалося змінити пароль ({code})",
+  "currentWeightDialogTitle": "Поточна вага (кг)",
+  "dailyTargetLabel": "ДЕННА ЦІЛЬ",
+  "datePlaceholder": "дд.мм.рррр",
+  "done": "Готово",
+  "emailAlreadyInUse": "Цей email уже зареєстровано.",
+  "emailNotVerifiedYet": "Email ще не підтверджено. Перевірте пошту та спробуйте знову.",
+  "emailSentBody": "Перевірте {email}\nта перейдіть за посиланням",
+  "emailSentTitle": "Лист надіслано!",
+  "enterEmail": "Введіть електронну пошту.",
+  "enterName": "Введіть ім'я.",
+  "enterValidEmail": "Введіть коректну електронну пошту",
+  "expiredActionCode": "Посилання застаріло. Запросіть новий лист.",
+  "forgotPasswordLink": "Забули?",
+  "forgotPasswordSubtitle": "Введіть email і ми надішлемо посилання для скидання",
+  "forgotPasswordTitle": "Забули пароль?",
+  "fromWeight": "від {weight} кг",
+  "genderFemale": "Жіноча",
+  "genderMale": "Чоловіча",
+  "genderStepTitle": "Стать",
+  "genericErrorWithCode": "Помилка ({code})",
+  "goToJournal": "Перейти у щоденник",
+  "goalGainSubtitle": "Контрольований профіцит для рекомпозиції.",
+  "goalGainTitle": "Набрати вагу",
+  "goalLoseSubtitle": "Помірний дефіцит. Стабільно й без виснаження.",
+  "goalLoseTitle": "Схуднути",
+  "goalMaintainSubtitle": "Їсти на підтримку. Слідкувати — щоб бути в курсі.",
+  "goalMaintainTitle": "Утримати вагу",
+  "goalStepTitle": "Яка у вас основна ціль?",
+  "heightDialogTitle": "Зріст (см)",
+  "heightWeightStepSubtitle": "Постав свої числа. Зміни ваги фіксуватимеш у щоденнику.",
+  "heightWeightStepTitle": "Зріст і поточна вага",
+  "iVerified": "Я підтвердив",
+  "invalidActionCode": "Невірне або вже використане посилання.",
+  "invalidCredential": "Невірні облікові дані.",
+  "invalidEmailFormat": "Невірний формат email.",
+  "invalidResetLink": "Невірне посилання для скидання пароля.",
+  "labelConfirmPassword": "ПІДТВЕРДИТИ ПАРОЛЬ",
+  "labelCurrentWeight": "ПОТОЧНА ВАГА",
+  "labelEmail": "ЕЛЕКТРОННА ПОШТА",
+  "labelHeight": "ЗРІСТ",
+  "labelName": "ІМ'Я",
+  "labelNewPassword": "НОВИЙ ПАРОЛЬ",
+  "labelPassword": "ПАРОЛЬ",
+  "landingBenefit1Subtitle": "Числа — з фізіології, а не з фітнес-фольклору.",
+  "landingBenefit1Title": "Наукова база",
+  "landingBenefit2Subtitle": "Записуй їжу текстом — Apri розбереться зі всім.",
+  "landingBenefit2Title": "Apri — твій AI асистент",
+  "landingBenefit3Subtitle": "Схуднути, утримати, набрати — змінюйте мету коли потрібно.",
+  "landingBenefit3Title": "Твій темп",
+  "landingFooter": "Близько 2 хвилин · будь-який крок можна пропустити · все можна змінити пізніше",
+  "landingRibbon": "ДВІ ХВИЛИНИ · НІЧОГО ЗАЙВОГО",
+  "landingTagline": "AI-компаньйон який відкриває твій шлях до здоров'я.\nНалаштуємо під тебе.",
+  "landingWelcomePrefix": "Ласкаво просимо в",
+  "loginSubtitle": "Продовжимо з того ж місця.",
+  "loginTitle": "З поверненням",
+  "macroCarbs": "ВУГЛ",
+  "macroFat": "ЖИР",
+  "macroGrams": "{grams}г",
+  "macroProtein": "БІЛ",
+  "meetApri": "Знайомство з Apri →",
+  "nameMinLength": "Ім'я має містити щонайменше 2 символи",
+  "nameTooLong": "Ім'я занадто довге",
+  "newPasswordSubtitle": "Придумайте новий пароль для вашого акаунту",
+  "newPasswordTitle": "Новий пароль",
+  "next": "Далі ›",
+  "nextShort": "Далі",
+  "noAccount": "Немає акаунту? ",
+  "noArguments": "Немає аргументів",
+  "noProductData": "Немає даних продукту",
+  "operationNotAllowed": "Цей спосіб входу вимкнено в консолі Firebase.",
+  "orDivider": "АБО",
+  "passwordMinLength": "Пароль має містити щонайменше 6 символів.",
+  "passwordResetSuccess": "Пароль успішно оновлено",
+  "passwordsDoNotMatch": "Паролі не збігаються.",
+  "recommendedOption": "Рекомендований варіант",
+  "refreshStatusFailed": "Не вдалося оновити статус. Спробуйте ще раз.",
+  "registerSubtitle": "Хвилина — і твій щоденник готовий.",
+  "registerTitle": "Почнімо",
+  "rememberMe": "Запам'ятати мене",
+  "resend": "Надіслати ще раз",
+  "resendWithCooldown": "Надіслати ще раз ({seconds}с)",
+  "resultEyebrow": "+ ВАШІ ЧИСЛА",
+  "resultFooter": "Це стартові числа. Підлаштуємо їх після першого тижня — за відгуками та щоденником.",
+  "resultGoalGainSubtitle": "Додамо збалансований надлишок енергії для набору.",
+  "resultGoalLoseSubtitle": "Побудуємо день навколо легкого дефіциту калорій — без різких обмежень.",
+  "resultGoalMaintainSubtitle": "Триматимемо поточну вагу з ясним орієнтиром щодня.",
+  "resultTitle": "Ось ваш денний план.",
+  "save": "Зберегти",
+  "send": "Надіслати",
+  "sendEmailFailedRetry": "Не вдалося надіслати лист. Спробуйте ще раз.",
+  "sendEmailFailedWithCode": "Не вдалося надіслати лист ({code})",
+  "sendVerificationFailed": "Не вдалося надіслати лист. Спробуйте пізніше.",
+  "signIn": "Увійти",
+  "signInWithGoogle": "Увійти через Google",
+  "signUp": "Зареєструватися",
+  "targetWeightDialogTitle": "Цільова вага (кг)",
+  "targetWeightStepSubtitle": "Цільова вага. Реалістично — краще, ніж швидко.",
+  "targetWeightStepTitle": "До якої ваги йдемо?",
+  "timeoutExceeded": "Час очікування вичерпано",
+  "tooManyRequests": "Забагато спроб. Спробуйте пізніше.",
+  "unitCm": "см",
+  "unitKcal": " ккал",
+  "unitKg": "кг",
+  "unknownError": "Невідома помилка: {error}",
+  "userNotFound": "Користувача з таким email не знайдено.",
+  "verificationEmailResent": "Лист підтвердження надіслано повторно.",
+  "verifyEmailBodyNoEmail": "Ми надіслали лист на вашу пошту. Відкрийте посилання в листі, потім натисніть «Я підтвердив».",
+  "verifyEmailBodyWithEmail": "Ми надіслали лист на {email}. Відкрийте посилання в листі, потім натисніть «Я підтвердив».",
+  "verifyEmailTitle": "Підтвердіть email",
+  "weakPassword": "Пароль занадто слабкий (мін. 6 символів).",
+  "weightDiffNegative": "{diff} кг",
+  "weightDiffPositive": "+{diff} кг",
+  "weightHintExample": "напр. 71.5",
+  "wrongPassword": "Невірний пароль.",
+  "activityCycling": "Вело",
+  "activityKcalEstimate": "~{kcal} ккал",
+  "activityRunning": "Біг",
+  "activitySectionHint": "Обери тип навантаження та збережи оцінку спалювання.",
+  "activityStrength": "Силові",
+  "activitySwimming": "Плавання",
+  "activityTitle": "Активність",
+  "activityWalking": "Ходьба",
+  "activityYoga": "Йога",
+  "add": "Додати",
+  "addIngredientsHint": "Додайте інгредієнти",
+  "addMeasurementRecords": "Додайте записи вимірювань",
+  "addMoreDaysForTrend": "Додай виміри в інший день щоб побачити динаміку",
+  "addPhoto": "Додати фото",
+  "addToDiaryTitle": "Додати в щоденник",
+  "addToMeal": "Додати до {meal}",
+  "addTooltip": "Додати",
+  "addWaterTitle": "Додати воду",
+  "addedToDiary": "Додано в щоденник",
+  "badge7DayStreak": "7 днів поспіль",
+  "badgeDone": "Виконано",
+  "badgeFirstEntry": "Перший запис",
+  "badgeFirstKilogram": "Перший кілограм",
+  "badgeInProgress": "В процесі",
+  "badgeLocked": "Заблоковано",
+  "badgeWaterBalance": "Водний баланс",
+  "badgesTab": "Відзнаки",
+  "barcodeProductNotFound": "Продукт не знайдено. Спробуйте ввести вручну.",
+  "barcodeTooltip": "Штрихкод",
+  "biceps": "Біцепс",
+  "bmi": "ІМТ",
+  "bmiDialogTitle": "Індекс маси тіла (ІМТ)",
+  "bmiFormula": "ІМТ = вага (кг) / зріст² (м)",
+  "bmiNormal": "Норма",
+  "bmiObese": "Ожиріння",
+  "bmiOverweight": "Надмірна вага",
+  "bmiRangeRow": "{range} — {label}",
+  "bmiUnderweight": "Недостатня вага",
+  "bodyMeasurements": "Виміри тіла",
+  "calf": "Гомілка",
+  "calories": "Калорії",
+  "caloriesChart": "Калорії",
+  "caloriesKcal": "🔥 Калорії (ккал)",
+  "carbs": "Вуглеводи",
+  "carbsG": "🌾 Вуглеводи (г)",
+  "carbsShort": "вугл.",
+  "changeQuantity": "Змінити кількість",
+  "chest": "Груди",
+  "cholesterolMg": "Холестерин (мг)",
+  "close": "Закрити",
+  "consumptionLabel": "Споживання",
+  "cookingTab": "Приготування",
+  "createCustomDish": "Створити власну страву",
+  "createDishTitle": "Створити страву",
+  "dataUnavailable": "Дані недоступні",
+  "datePickerHelp": "Оберіть день",
+  "defaultDishName": "Страва",
+  "deleted": "Видалено",
+  "detailedNutrients": "Детальні поживні речовини",
+  "detailsTooltip": "Деталі",
+  "diaryToday": "Щоденник сьогодні",
+  "diaryTodaySelected": "✓ Щоденник сьогодні",
+  "dishNameHint": "Назва страви",
+  "dishSaved": "Страву збережено!",
+  "emptyMeal": "Поки порожньо",
+  "entrySubtitle": "{name} • {calories} ккал",
+  "entrySubtitleWithGrams": "{name} — {grams}г • {calories} ккал",
+  "fat": "Жири",
+  "fatG": "🧈 Жири (г)",
+  "fatsShort": "жири",
+  "favourites": "Улюблені",
+  "fiber": "Волокна",
+  "fiberG": "Волокна (г)",
+  "foodAddedToMeal": "{name} додано до {meal}",
+  "foodAdditivesTab": "ХАРЧОВІ ДОБАВКИ",
+  "frequentSearches": "Найчастіші запити",
+  "friendFallback": "друже",
+  "goal": "Ціль",
+  "gotIt": "Зрозуміло",
+  "gramsLabel": "Грами",
+  "height": "Зріст",
+  "heightValue": "{value} см",
+  "hips": "Стегна",
+  "howManyGrams": "Скільки грам додати?",
+  "ingredientLine": "{grams}г · {kcal} ккал",
+  "ingredients": "Інгредієнти",
+  "ingredientsTab": "Інгредієнти",
+  "kcalPer100g": "{kcal} ккал / 100 г",
+  "kcalPerServing": "{calories} ккал / порція",
+  "kcalRing": "{consumed} / {limit} ккал",
+  "kcalShort": "ккал",
+  "kcalValue": "{value} ккал",
+  "logParameters": "Запис параметрів",
+  "logViaApri": "Записати через Apri",
+  "logViaApriSubtitle": "Фото та оцінка нейромережею",
+  "logWeight": "Записати вагу",
+  "logWeightManual": "Ввести вагу вручну",
+  "macroCarbsInfo": "Рекомендована ціль береться з вашого профілю (users/targetCarbsG).",
+  "macroCarbsShort": "ВУГЛ",
+  "macroCarbsTitle": "Вуглеводи",
+  "macroFatInfo": "Рекомендована ціль береться з вашого профілю (users/targetFatG).",
+  "macroFatShort": "ЖИР",
+  "macroFatTitle": "Жири",
+  "macroProteinInfo": "Рекомендована ціль береться з вашого профілю (users/targetProteinG).",
+  "macroProteinShort": "БІЛ",
+  "macroProteinTitle": "Білки",
+  "macroRow": "{label}: {current}/{goal}г",
+  "macroValue": "{label}: {value} г",
+  "mainNutrients": "Основні поживні речовини",
+  "manualEntry": "Записати значення",
+  "manualEntryTitle": "Записати значення",
+  "mealBreakfast": "Сніданок",
+  "mealDinner": "Вечеря",
+  "mealLunch": "Обід",
+  "mealSnack": "Перекус",
+  "mealSnack2": "Другий перекус",
+  "mealSnack3": "Третій перекус",
+  "mealTypeLabel": "Прийом їжі",
+  "mealsSectionTitle": "Прийоми їжі",
+  "measurementsSection": "Вимірювання",
+  "myDishes": "Мої страви",
+  "myDishesSelected": "✓ Мої страви",
+  "myMetrics": "Мої показники",
+  "myProgress": "Мій прогрес",
+  "neck": "Шия",
+  "newGramsTitle": "Нові грами",
+  "noCaloriesPer100g": "Немає даних про калорії на 100 г",
+  "noSavedDishes": "У журналі ще немає збережених страв.",
+  "notEnoughChartData": "Недостатньо даних для графіка",
+  "notEnoughData": "Недостатньо даних",
+  "nothingFound": "Нічого не знайдено",
+  "nutritionPer100g": "Харчова цінність (на 100г)",
+  "nutritionalValueTab": "ХАРЧОВА ЦІННІСТЬ",
+  "parametersUpdated": "Параметри успішно оновлено!",
+  "period30d": "30д",
+  "period7d": "7д",
+  "period90d": "90д",
+  "periodAll": "Все",
+  "potassiumMg": "Калій (мг)",
+  "productOrDishNameHint": "Назва продукту або страви",
+  "productsMinChars": "Введіть щонайменше 2 символи в полі пошуку, щоб знайти продукти в Open Food Facts.",
+  "protein": "Білки",
+  "proteinG": "🥩 Білки (г)",
+  "proteinsShort": "білки",
+  "quantity": "Кількість",
+  "quantityUpdated": "Кількість оновлено",
+  "quickAdd": "Додати",
+  "quickApri": "Apri",
+  "quickBarcode": "Штрихкод",
+  "quickPhoto": "Фото",
+  "recentSearches": "Недавні пошуки",
+  "recipeMacrosLine": "{calories} ккал на порцію · Б {protein} г · Ж {fat} г · В {carbs} г",
+  "recipeNotFound": "Рецепт не знайдено",
+  "recipeTitle": "Рецепт",
+  "retry": "Повторити",
+  "returnToToday": "Повернутись до сьогодні",
+  "saturatedFatG": "Насичені жири (г)",
+  "saveDish": "Зберегти страву",
+  "saveMeasurements": "Зберегти виміри",
+  "saveMeasurementsFailed": "Не вдалося зберегти виміри. Спробуйте ще раз.",
+  "saveTo": "Зберегти в",
+  "saveWorkout": "Зберегти тренування",
+  "saved": "Збережено",
+  "savedExclamation": "Збережено!",
+  "searchEmptyHint": "Почніть з пошуку або оберіть продукт на інших вкладках.",
+  "searchHint": "Шукати продукти, страви, рецепти...",
+  "selectActivity": "Оберіть активність",
+  "serving100g": "100 г",
+  "serving100ml": "100 мл",
+  "serving10g": "10 г",
+  "serving150g": "150 г",
+  "serving200g": "200 г",
+  "serving250g": "250 г",
+  "serving250ml": "250 мл",
+  "serving50g": "50 г",
+  "serving50ml": "50 мл",
+  "serving5g": "5 г",
+  "servingEggLarge70": "велике (70 г)",
+  "servingEggPiece55": "штука (55 г)",
+  "servingGlass200": "склянка (200 мл)",
+  "servingHandful30": "жменя (30 г)",
+  "servingPiece150": "штука (150 г)",
+  "servingPortion100": "порція (100 г)",
+  "servingPortion150": "порція (150 г)",
+  "servingPortion200": "порція (200 г)",
+  "servingPortion50": "порція (50 г)",
+  "servingRecipePortion": "порція рецепту",
+  "servingSlice20": "скибочка (20 г)",
+  "servingSlice30": "скибочка (30 г)",
+  "servingSlice50": "скибочка (50 г)",
+  "servingUnitG": "г",
+  "servingUnitMl": "мл",
+  "servingsCount": "Кількість порцій:",
+  "servingsShort": "порц.",
+  "sodiumMg": "Натрій (мг)",
+  "statisticsTab": "Статистика",
+  "sugarG": "Цукор (г)",
+  "tabAll": "Все",
+  "tabDishes": "Страви",
+  "tabProducts": "Продукти",
+  "tabRecipes": "Рецепти",
+  "tapToUpdate": "Натисни щоб оновити",
+  "todayShort": "Сьог",
+  "totalDishWeight": "г — загальна вага страви",
+  "unitG": "г",
+  "unitGram": "г",
+  "unitL": "л",
+  "unitLabel": "Одиниця",
+  "unitMl": "мл",
+  "unitPiece": "штука",
+  "unitServing": "порція",
+  "userNotAuthorized": "Користувач не авторизований",
+  "waist": "Талія",
+  "waterAdd250": "+250 мл",
+  "waterAdd500": "+500 мл",
+  "waterChart": "Вода",
+  "waterProgress": "{percent}% цілі · {ml} мл",
+  "waterTitle": "Вода",
+  "weekdayFri": "Пт",
+  "weekdayMon": "Пн",
+  "weekdaySat": "Сб",
+  "weekdaySun": "Нд",
+  "weekdayThu": "Чт",
+  "weekdayTue": "Вт",
+  "weekdayWed": "Ср",
+  "weight": "Вага",
+  "weightExample": "Наприклад 72.5",
+  "weightKgTitle": "Вага, кг",
+  "weightValue": "{value} кг",
+  "yourBmi": "Ваш ІМТ: {value} — {label}",
+  "barcodeScannerHint": "Наведи камеру на штрихкод",
+  "barcodeScannerTitle": "Сканування штрихкоду",
+  "createGoalDeadline": "Дедлайн",
+  "createGoalDescriptionLabel": "Опис",
+  "createGoalNameLabel": "Назва",
+  "createGoalSubmit": "Створити ціль",
+  "createGoalTargetLabel": "Цільове значення",
+  "createGoalTitle": "Нова ціль",
+  "createGoalTypeCalories": "Ккал",
+  "createGoalTypeCustom": "Своя",
+  "createGoalTypeWater": "Вода",
+  "createGoalTypeWeight": "Вага",
+  "createGoalTypeWorkout": "Трен",
+  "createGoalUnitCustom": "од.",
+  "createGoalUnitGlasses": "склянок",
+  "createGoalUnitKcal": "ккал",
+  "createGoalUnitKg": "кг",
+  "createGoalUnitLabel": "Одиниці",
+  "createGoalUnitTimes": "разів",
+  "createGoalValidation": "Заповніть назву та ціль",
+  "foodDetailAdd": "Додати",
+  "foodDetailAddIngredient": "Додати інгредієнт",
+  "foodDetailAddIngredientRequired": "Додай хоча б один інгредієнт.",
+  "foodDetailAddToJournal": "✓ Додати до щоденника",
+  "foodDetailAddedToJournal": "Додано до щоденника",
+  "foodDetailAmountLabel": "Кількість",
+  "foodDetailCancel": "Скасувати",
+  "foodDetailCarbs": "🌾 Вуглеводи",
+  "foodDetailCheckIngredients": "Перевір назви та грами інгредієнтів.",
+  "foodDetailChooseMeal": "Обери прийом їжі",
+  "foodDetailDateTimeFormat": "{day} {month} {year} · {time}",
+  "foodDetailEdit": "Редагувати",
+  "foodDetailEnergyTitle": "Енергія",
+  "foodDetailFat": "🧈 Жири",
+  "foodDetailFavouriteUpdateFailed": "Не вдалося оновити обране",
+  "foodDetailGramsDialogTitle": "Грами: {name}",
+  "foodDetailGramsLabel": "Грами",
+  "foodDetailGramsSuffix": "г",
+  "foodDetailIngredientGrams": "{grams} г",
+  "foodDetailIngredientsSaved": "Інгредієнти збережено!",
+  "foodDetailIngredientsTitle": "Інгредієнти",
+  "foodDetailKcalGoal": "/ {goal} ккал",
+  "foodDetailKcalValue": "{value} ккал",
+  "foodDetailMealBreakfast": "Сніданок",
+  "foodDetailMealChosenAfterAdd": "Прийом їжі обирається після натискання «Додати до щоденника».",
+  "foodDetailMealDinner": "Вечеря",
+  "foodDetailMealLunch": "Обід",
+  "foodDetailMealSnack": "Перекус",
+  "foodDetailNoIngredientsYet": "Поки немає інгредієнтів. Натисни «Редагувати», щоб додати.",
+  "foodDetailNoMacroData": "Немає даних БЖВ для діаграми",
+  "foodDetailNutrientsTitle": "Поживні речовини",
+  "foodDetailProtein": "🥩 Білки",
+  "foodDetailSave": "Зберегти",
+  "foodDetailSourceApriCreated": "Створено в Apri",
+  "foodDetailSourceCustom": "Моя страва",
+  "foodDetailSourceLocal": "Локальна база",
+  "foodDetailSourceManual": "Вручну",
+  "foodDetailSourceRecipe": "Рецепт ApriGoal",
+  "geminiErrorGeneric": "Щось пішло не так. Спробуй ще раз.",
+  "geminiErrorNoNetwork": "Немає підключення до інтернету.",
+  "geminiErrorRateLimit": "Забагато запитів. Зачекай хвилину і спробуй ще раз.",
+  "goalsDelete": "Видалити",
+  "goalsEmptyActive": "Додайте першу ціль (+)",
+  "goalsEmptyCompleted": "Немає виконаних",
+  "goalsErrorPrefix": "Помилка: {error}",
+  "goalsMarkDone": "Виконано",
+  "goalsProgress": "{current} / {target} {unit}",
+  "goalsScreenTitle": "SMART-цілі",
+  "goalsTabActive": "Активні",
+  "goalsTabCompleted": "Виконані",
+  "monthApril": "квітня",
+  "monthAugust": "серпня",
+  "monthDecember": "грудня",
+  "monthFebruary": "лютого",
+  "monthJanuary": "січня",
+  "monthJuly": "липня",
+  "monthJune": "червня",
+  "monthMarch": "березня",
+  "monthMay": "травня",
+  "monthNovember": "листопада",
+  "monthOctober": "жовтня",
+  "monthSeptember": "вересня",
+  "notificationChannelWater": "Вода",
+  "notificationChannelWaterDesc": "Нагадування пити воду",
+  "notificationChannelWeight": "Вага",
+  "notificationChannelWeightDesc": "Щотижневе зважування",
+  "notificationChannelWorkout": "Тренування",
+  "notificationChannelWorkoutDesc": "Нагадування про тренування",
+  "notificationTestBody": "Якщо бачиш це — локальні сповіщення працюють! 🎉",
+  "notificationTestTitle": "Тест Aprigoal",
+  "notificationWaterBody": "Не забудь попити води 💧",
+  "notificationWaterTitle": "Час води",
+  "notificationWeightBody": "Час зважитись ⚖️",
+  "notificationWeightTitle": "Вага",
+  "notificationWorkoutBody": "Час розім'ятись 🏋️",
+  "notificationWorkoutTitle": "Тренування",
+  "notificationsDailyAt": "Щодня {time}",
+  "notificationsTestButton": "Тест сповіщення",
+  "notificationsTestSent": "Надіслано!",
+  "notificationsWaterReminder": "Нагадування про воду",
+  "notificationsWaterTime": "Час води",
+  "notificationsWeightMonday": "Зважування щопонеділка 09:00",
+  "notificationsWorkoutReminder": "Нагадування про тренування",
+  "notificationsWorkoutTime": "Час тренувань",
+  "profileActivityHighSubtitle": "Інтенсивні тренування 6–7 разів на тиждень.",
+  "profileActivityHighTitle": "Активний",
+  "profileActivityLightSubtitle": "Прогулянки, легкі тренування 1–3 рази на тиждень.",
+  "profileActivityLightTitle": "Легкий",
+  "profileActivityModerateSubtitle": "Тренування 3–5 разів на тиждень.",
+  "profileActivityModerateTitle": "Помірний",
+  "profileActivitySedentarySubtitle": "Офіс, тренувань мало або немає.",
+  "profileActivitySedentaryTitle": "Сидячий",
+  "profileActivityVeryHighSubtitle": "Двічі на день або фізична робота.",
+  "profileActivityVeryHighTitle": "Спортивний",
+  "profileCustomKcalLabel": "Добова норма калорій, ккал",
+  "profileCustomKcalValidation": "Вкажіть добову норму калорій (800–8000)",
+  "profileCustomSave": "Зберегти",
+  "profileCustomSaved": "Збережено",
+  "profileCustomSettingsTitle": "Власні налаштування",
+  "profileCustomWaterHelper": "Наприклад 2000 мл",
+  "profileCustomWaterLabel": "Норма води, мл на день",
+  "profileCustomWaterValidation": "Норма води: 500–6000 мл",
+  "profileEditEmailHelper": "Зміна email незабаром у застосунку",
+  "profileEditEmailLabel": "Email",
+  "profileEditNameLabel": "Ім'я",
+  "profileEditSave": "Зберегти",
+  "profileEditSaved": "Збережено",
+  "profileEditTitle": "Профіль",
+  "profileGoalsActivityLevel": "Рівень активності",
+  "profileGoalsBirthDate": "Дата народження",
+  "profileGoalsCurrentWeight": "Поточна вага",
+  "profileGoalsCurrentWeightDialog": "Поточна вага (кг)",
+  "profileGoalsEstimatedNorm": "Орієнтовна норма зараз: {kcal} ккал",
+  "profileGoalsFemale": "Жіноча",
+  "profileGoalsGainWeight": "Набрати вагу",
+  "profileGoalsGender": "Стать",
+  "profileGoalsHeight": "Зріст",
+  "profileGoalsHeightDialog": "Зріст (см)",
+  "profileGoalsHeightValue": "{value} см",
+  "profileGoalsHeightWeight": "Зріст і вага",
+  "profileGoalsLoseWeight": "Схуднути",
+  "profileGoalsMainGoal": "Основна ціль",
+  "profileGoalsMaintain": "Утримати вагу",
+  "profileGoalsMale": "Чоловіча",
+  "profileGoalsPickDate": "Оберіть дату",
+  "profileGoalsPreferNotSay": "Не хочу казати",
+  "profileGoalsSave": "Зберегти",
+  "profileGoalsSavedNorm": "Збережено. Нова норма: {kcal} ккал/день",
+  "profileGoalsTargetWeight": "Цільова вага",
+  "profileGoalsTargetWeightDialog": "Цільова вага (кг)",
+  "profileGoalsTitle": "Ціль і параметри",
+  "profileGoalsWeightValue": "{value} кг",
+  "profileNotificationsTitle": "Поради та сповіщення",
+  "recipesCatalogBakedSalmon": "Лосось запечений",
+  "recipesCatalogBorscht": "Борщ український",
+  "recipesCatalogBuckwheatVeg": "Гречка з овочами",
+  "recipesCatalogCaesarSalad": "Салат Цезар",
+  "recipesCatalogCheeseVarenyky": "Вареники з сиром",
+  "recipesCatalogChickenBulgur": "Куряча грудка з булгуром",
+  "recipesCatalogGrilledChicken": "Куряча грудка гриль",
+  "recipesCatalogKcalTime": "{kcal} ккал · {time}",
+  "recipesCatalogOatmealBerries": "Вівсянка з ягодами",
+  "recipesCatalogSyrniki": "Сирники з йогуртом",
+  "recipesCatalogVeggieOmelet": "Омлет з овочами",
+  "recipesComingSoon": "Рецепт буде доступний незабаром",
+  "recipesFavourites": "Улюблені",
+  "recipesFilterAll": "Все",
+  "recipesFilterDishes": "Страви",
+  "recipesFilterMine": "Мої",
+  "recipesFilterProducts": "Продукти",
+  "recipesFrequentSearches": "Найчастіші запити",
+  "recipesNothingFound": "Нічого не знайдено",
+  "recipesRecentSearches": "Недавні пошуки",
+  "recipesScreenTitle": "Харчування",
+  "recipesSearchHint": "Шукати продукти, страви...",
+  "recipesTabMyDishes": "Мої страви",
+  "recipesTabRecipes": "Рецепти",
+  "visionAddFoodButton": "+ Додати",
+  "visionAddFoodFailedGeneric": "Не вдалося записати страву — уточни назву та калорії.",
+  "visionAddFoodFailedNamed": "Не знайшов «{food}» і немає коректних даних для запису. Спробуй «Рецепти» або додай калорії.",
+  "visionAskGramsDefault": "Напиши, будь ласка, скільки грам або порцій — число або «тарілка», «порція», «склянка».",
+  "visionAskGramsFood": "Скільки грам «{food}» ти зʼїв? Можна просто число.",
+  "visionAskGramsGeneric": "Скільки грам або якої порції? Напиши число або «тарілка», «порція».",
+  "visionAskGramsQuestion": "Скільки грам {food} ти зʼїв?",
+  "visionCamera": "Камера",
+  "visionClipboardEmpty": "(Повідомлення без тексту)",
+  "visionClipboardPhoto": "(Фото)",
+  "visionClose": "Закрити",
+  "visionConfirmCancelled": "Добре, не записую.",
+  "visionCopied": "Скопійовано",
+  "visionCopy": "Копіювати",
+  "visionCopyMealFailed": "Не вдалося скопіювати прийом їжі. Перевір дати та назву прийому.",
+  "visionCopyMealRange": "Скопіював {meal} з {sourceDate} на {days} днів ({fromDate} — {toDate}, {perDay} поз./день, {mode}).",
+  "visionCopyMealSingle": "{verb} {meal} з {sourceDate} на {targetDate} ({count} {countLabel}).",
+  "visionCopyMealSourceEmpty": "У {meal} за {date} немає записів — нічого копіювати.",
+  "visionCopyModeAppend": "додавання",
+  "visionCopyModeReplace": "заміна",
+  "visionCopyVerbAppend": "Додав",
+  "visionCopyVerbReplace": "Поставив",
+  "visionCreateDishFailed": "Не вдалося створити страву — перевір інгредієнти та грамовки.",
+  "visionCreateDishNeedIngredients": "Потрібні назва страви та інгредієнти з грамами.",
+  "visionDefaultDishName": "Страва",
+  "visionDefaultFoodName": "цієї їжі",
+  "visionDefaultPhotoFoodName": "Страва з фото",
+  "visionDisclaimer": "Apri — AI-асистент. Може помилятися. Поради не замінюють консультацію лікаря.",
+  "visionDishCreatedGeneric": "Страву створено!",
+  "visionDishCreatedNamed": "Страву «{name}» створено!",
+  "visionDishSavedGeneric": "Страву збережено в «Мої страви».",
+  "visionDishSavedNamed": "Страву «{name}» збережено в «Мої страви».",
+  "visionEdit": "Редагувати",
+  "visionErrorBadDate": "Не вдалося розпізнати дату. Напиши ДД.ММ.РРРР або «сьогодні» / «вчора».",
+  "visionErrorBadOffset": "Некоректне зміщення днів.",
+  "visionErrorDuringRecord": "Помилка під час запису. Спробуй ще раз.",
+  "visionErrorEmptyModelResponse": "Порожня відповідь від моделі",
+  "visionErrorFutureDate": "Дата не може бути в майбутньому. Обери сьогодні, вчора або минулу дату.",
+  "visionErrorMissingApiKey": "Додайте GEMINI_API_KEY через --dart-define=GEMINI_API_KEY=...",
+  "visionErrorNoMetrics": "Немає жодного параметра для збереження. Додай хоча б одне число.",
+  "visionErrorNotAuthorized": "Користувач не авторизований",
+  "visionErrorRecordFoodNamed": "Не зміг записати «{food}» з такими даними. Перевір базу або калорії.",
+  "visionErrorRecordGeneric": "Не вдалося записати — уточни назву або додай страву в «Рецепти».",
+  "visionErrorSaveDataFailed": "Не вдалося зберегти дані. Спробуй ще раз.",
+  "visionErrorUnsupportedFunction": "Функція не підтримується.",
+  "visionFoodAddedToJournal": "{name} додано до щоденника!",
+  "visionFoodNotFoundGeneric": "Не зміг знайти цю страву. Додай її вручну або через «Рецепти».",
+  "visionFoodNotFoundNamed": "Не знайшов «{food}» у твоїх стравах і базі. Спробуй уточнити назву або «Рецепти».",
+  "visionGallery": "Галерея",
+  "visionGramsValue": "{value} г",
+  "visionHeaderSubtitle": "AI асистент",
+  "visionImageCuePhoto": "фото",
+  "visionInputHint": "Написати Apri...",
+  "visionKcalValue": "{value} ккал",
+  "visionMealGramsLine": "{meal}  •  {grams} г",
+  "visionMeasurementLabelBiceps": "обхват біцепса",
+  "visionMeasurementLabelCalf": "обхват гомілки",
+  "visionMeasurementLabelChest": "обхват грудей",
+  "visionMeasurementLabelGeneric": "вимір",
+  "visionMeasurementLabelHips": "обхват стегон",
+  "visionMeasurementLabelNeck": "обхват шиї",
+  "visionMeasurementLabelWaist": "обхват талії",
+  "visionMeasurementLabelWeight": "вагу",
+  "visionMeasurementSaveFailed": "Не вдалося зберегти вимір.",
+  "visionMeasurementSavedLabel": "Збережено {label}: {value}{unit}",
+  "visionMeasurementsSaved": "✓ Збережено на {date}: {details}.",
+  "visionMetricBiceps": "біцепс {value} см",
+  "visionMetricCalf": "гомілка {value} см",
+  "visionMetricChest": "груди {value} см",
+  "visionMetricHips": "стегна {value} см",
+  "visionMetricNeck": "шия {value} см",
+  "visionMetricWaist": "талія {value} см",
+  "visionMetricWeight": "вага {value} кг",
+  "visionNo": "Ні",
+  "visionNoPendingConfirmation": "Немає очікуваного підтвердження.",
+  "visionPhotoAnalysisTitle": "Аналіз фото",
+  "visionPhotoFoodMacrosLine": "~{grams} г  •  {calories} ккал",
+  "visionPosPerDay": "поз./день",
+  "visionPositionSingular": "позиція",
+  "visionPositionsPlural": "позицій",
+  "visionQuickChipAnalyzeDay": "Проаналізуй мій день",
+  "visionQuickChipAteEggBreakfast": "З'їв яєчню на сніданок",
+  "visionQuickChipCopyYesterdayBreakfast": "Скопіюй вчорашній сніданок",
+  "visionQuickChipLunchSuggestion": "Що з'їсти на обід?",
+  "visionQuickChipWeighedMorning": "Вранці зважився",
+  "visionRecordToJournal": "Записати в щоденник",
+  "visionRecordedFoodEnjoy": "Записав «{food}» до {meal} — смачного!",
+  "visionRecordedFoodGrams": "Записав «{food}» до {meal} — {grams} г.",
+  "visionRecordedToJournal": "Записав у щоденник.",
+  "visionSaveFailedShort": "Не вдалося зберегти.",
+  "visionSavedShort": "✓ Збережено.",
+  "visionSavedToJournal": "✅ Записано в щоденник!",
+  "visionSavedToMyDishes": "Збережено в «Мої страви»",
+  "visionSettingsSoon": "Налаштування — незабаром",
+  "visionSpeakNow": "Говоріть…",
+  "visionSpeechUnavailable": "Розпізнавання мови недоступне",
+  "visionTodayStats": "Ось статистика на сьогодні: {calories} ккал із приблизно {target} ккал (залишилось близько {left} ккал). Білки ~{protein} г, жири ~{fat} г, вуглеводи ~{carbs} г.",
+  "visionTypingAnalyzingDiet": "Apri аналізує твій раціон...",
+  "visionTypingCountingCalories": "Apri рахує калорії...",
+  "visionTypingDefault": "Apri пише відповідь...",
+  "visionTypingRecordingJournal": "Apri записує в щоденник...",
+  "visionTypingSearchingRecipes": "Apri шукає рецепти...",
+  "visionUnknownConfirmationType": "Невідомий тип підтвердження.",
+  "visionWelcomeMessage": "Привіт! Я Apri — допомагаю з харчуванням і щоденником. Розкажи що їв сьогодні або запитай про калорії та вагу.\n\nНагадую: я можу помилятися; рішення про здоров'я — з лікарем.",
+  "visionYes": "Так",
+  "@apriIntroHeader": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "@authErrorWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "@bmrTdeeLine": {
+    "placeholders": {
+      "bmr": {
+        "type": "String"
+      },
+      "tdee": {
+        "type": "String"
+      }
+    }
+  },
+  "@changePasswordFailedWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "@emailSentBody": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "@fromWeight": {
+    "placeholders": {
+      "weight": {
+        "type": "String"
+      }
+    }
+  },
+  "@genericErrorWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "@macroGrams": {
+    "placeholders": {
+      "grams": {
+        "type": "String"
+      }
+    }
+  },
+  "@resendWithCooldown": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "@sendEmailFailedWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "@unknownError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "@verifyEmailBodyWithEmail": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "@weightDiffNegative": {
+    "placeholders": {
+      "diff": {
+        "type": "String"
+      }
+    }
+  },
+  "@weightDiffPositive": {
+    "placeholders": {
+      "diff": {
+        "type": "String"
+      }
+    }
+  },
+  "@activityKcalEstimate": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "@addToMeal": {
+    "placeholders": {
+      "meal": {
+        "type": "String"
+      }
+    }
+  },
+  "@bmiRangeRow": {
+    "placeholders": {
+      "range": {
+        "type": "String"
+      },
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "@entrySubtitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "calories": {
+        "type": "String"
+      }
+    }
+  },
+  "@entrySubtitleWithGrams": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "grams": {
+        "type": "String"
+      },
+      "calories": {
+        "type": "String"
+      }
+    }
+  },
+  "@foodAddedToMeal": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "meal": {
+        "type": "String"
+      }
+    }
+  },
+  "@heightValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@ingredientLine": {
+    "placeholders": {
+      "grams": {
+        "type": "String"
+      },
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "@kcalPer100g": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "@kcalPerServing": {
+    "placeholders": {
+      "calories": {
+        "type": "String"
+      }
+    }
+  },
+  "@kcalRing": {
+    "placeholders": {
+      "consumed": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "@kcalValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@macroRow": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "current": {
+        "type": "String"
+      },
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "@macroValue": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@recipeMacrosLine": {
+    "placeholders": {
+      "calories": {
+        "type": "String"
+      },
+      "protein": {
+        "type": "String"
+      },
+      "fat": {
+        "type": "String"
+      },
+      "carbs": {
+        "type": "String"
+      }
+    }
+  },
+  "@waterProgress": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      },
+      "ml": {
+        "type": "String"
+      }
+    }
+  },
+  "@weightValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@yourBmi": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "@foodDetailDateTimeFormat": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "month": {
+        "type": "String"
+      },
+      "year": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "@foodDetailGramsDialogTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@foodDetailIngredientGrams": {
+    "placeholders": {
+      "grams": {
+        "type": "String"
+      }
+    }
+  },
+  "@foodDetailKcalGoal": {
+    "placeholders": {
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "@foodDetailKcalValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@goalsErrorPrefix": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "@goalsProgress": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "@notificationsDailyAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "@profileGoalsEstimatedNorm": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "@profileGoalsHeightValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@profileGoalsSavedNorm": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "@profileGoalsWeightValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@recipesCatalogKcalTime": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionAddFoodFailedNamed": {
+    "placeholders": {
+      "food": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionAskGramsFood": {
+    "placeholders": {
+      "food": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionAskGramsQuestion": {
+    "placeholders": {
+      "food": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionCopyMealRange": {
+    "placeholders": {
+      "meal": {
+        "type": "String"
+      },
+      "sourceDate": {
+        "type": "String"
+      },
+      "days": {
+        "type": "String"
+      },
+      "fromDate": {
+        "type": "String"
+      },
+      "toDate": {
+        "type": "String"
+      },
+      "perDay": {
+        "type": "String"
+      },
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionCopyMealSingle": {
+    "placeholders": {
+      "verb": {
+        "type": "String"
+      },
+      "meal": {
+        "type": "String"
+      },
+      "sourceDate": {
+        "type": "String"
+      },
+      "targetDate": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      },
+      "countLabel": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionCopyMealSourceEmpty": {
+    "placeholders": {
+      "meal": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionDishCreatedNamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionDishSavedNamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionErrorRecordFoodNamed": {
+    "placeholders": {
+      "food": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionFoodAddedToJournal": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionFoodNotFoundNamed": {
+    "placeholders": {
+      "food": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionGramsValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionKcalValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionMealGramsLine": {
+    "placeholders": {
+      "meal": {
+        "type": "String"
+      },
+      "grams": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionMeasurementSavedLabel": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionMeasurementsSaved": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionMetricBiceps": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionMetricCalf": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionMetricChest": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionMetricHips": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionMetricNeck": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionMetricWaist": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionMetricWeight": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionPhotoFoodMacrosLine": {
+    "placeholders": {
+      "grams": {
+        "type": "String"
+      },
+      "calories": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionRecordedFoodEnjoy": {
+    "placeholders": {
+      "food": {
+        "type": "String"
+      },
+      "meal": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionRecordedFoodGrams": {
+    "placeholders": {
+      "food": {
+        "type": "String"
+      },
+      "meal": {
+        "type": "String"
+      },
+      "grams": {
+        "type": "String"
+      }
+    }
+  },
+  "@visionTodayStats": {
+    "placeholders": {
+      "calories": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      },
+      "left": {
+        "type": "String"
+      },
+      "protein": {
+        "type": "String"
+      },
+      "fat": {
+        "type": "String"
+      },
+      "carbs": {
+        "type": "String"
+      }
+    }
+  },
+  "searchMyDishesHint": "Шукати мої страви",
+  "createDishTooltip": "Створити страву",
+  "loadErrorWithDetail": "Помилка завантаження: {error}",
+  "loadErrorCheckInternet": "Помилка завантаження. Перевірте інтернет.",
+  "noDishesYet": "Ще немає страв",
+  "createFirstDishHint": "Створіть першу страву\nабо попросіть Apri",
+  "pickIngredientTitle": "Оберіть інгредієнт",
+  "searchTitle": "Пошук",
+  "@loadErrorWithDetail": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "googleSignInCancelled": "Скасовано користувачем",
+  "copyTooManyDays": "Занадто багато днів для копіювання (макс. {max})",
+  "noCalorieData": "Немає даних про калорії",
+  "kcalPer100gManual": "{kcal} ккал / 100 г · вручну",
+  "kcalPer100gLocal": "{kcal} ккал / 100 г · локально",
+  "oneServing": "1 порція",
+  "@copyTooManyDays": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "@kcalPer100gManual": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  },
+  "@kcalPer100gLocal": {
+    "placeholders": {
+      "kcal": {
+        "type": "String"
+      }
+    }
+  }
+}

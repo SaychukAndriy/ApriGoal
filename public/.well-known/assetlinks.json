@@ -1,0 +1,10 @@
+[{
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aprigoal.aprigoal",
+      "sha256_cert_fingerprints": [
+        "74:92:F9:FB:E1:E0:33:17:E7:0C:D1:A3:25:0A:BC:3D:61:D2:30:3D:02:1D:29:0D:6D:7D:09:56:FA:03:39:CC"
+      ]
+    }
+  }]

@@ -1,0 +1,1187 @@
+[
+  {
+    "key": "activityCycling",
+    "uk": "Вело",
+    "en": "Cycling"
+  },
+  {
+    "key": "activityKcalEstimate",
+    "uk": "~{kcal} ккал",
+    "en": "~{kcal} kcal"
+  },
+  {
+    "key": "activityRunning",
+    "uk": "Біг",
+    "en": "Running"
+  },
+  {
+    "key": "activitySectionHint",
+    "uk": "Обери тип навантаження та збережи оцінку спалювання.",
+    "en": "Choose an activity type and save your burn estimate."
+  },
+  {
+    "key": "activityStrength",
+    "uk": "Силові",
+    "en": "Strength"
+  },
+  {
+    "key": "activitySwimming",
+    "uk": "Плавання",
+    "en": "Swimming"
+  },
+  {
+    "key": "activityTitle",
+    "uk": "Активність",
+    "en": "Activity"
+  },
+  {
+    "key": "activityWalking",
+    "uk": "Ходьба",
+    "en": "Walking"
+  },
+  {
+    "key": "activityYoga",
+    "uk": "Йога",
+    "en": "Yoga"
+  },
+  {
+    "key": "add",
+    "uk": "Додати",
+    "en": "Add"
+  },
+  {
+    "key": "addIngredientsHint",
+    "uk": "Додайте інгредієнти",
+    "en": "Add ingredients"
+  },
+  {
+    "key": "addMeasurementRecords",
+    "uk": "Додайте записи вимірювань",
+    "en": "Add measurement records"
+  },
+  {
+    "key": "addMoreDaysForTrend",
+    "uk": "Додай виміри в інший день щоб побачити динаміку",
+    "en": "Add measurements on another day to see trends"
+  },
+  {
+    "key": "addPhoto",
+    "uk": "Додати фото",
+    "en": "Add photo"
+  },
+  {
+    "key": "addToDiaryTitle",
+    "uk": "Додати в щоденник",
+    "en": "Add to diary"
+  },
+  {
+    "key": "addToMeal",
+    "uk": "Додати до {meal}",
+    "en": "Add to {meal}"
+  },
+  {
+    "key": "addTooltip",
+    "uk": "Додати",
+    "en": "Add"
+  },
+  {
+    "key": "addWaterTitle",
+    "uk": "Додати воду",
+    "en": "Add water"
+  },
+  {
+    "key": "addedToDiary",
+    "uk": "Додано в щоденник",
+    "en": "Added to diary"
+  },
+  {
+    "key": "badge7DayStreak",
+    "uk": "7 днів поспіль",
+    "en": "7-day streak"
+  },
+  {
+    "key": "badgeDone",
+    "uk": "Виконано",
+    "en": "Completed"
+  },
+  {
+    "key": "badgeFirstEntry",
+    "uk": "Перший запис",
+    "en": "First entry"
+  },
+  {
+    "key": "badgeFirstKilogram",
+    "uk": "Перший кілограм",
+    "en": "First kilogram"
+  },
+  {
+    "key": "badgeInProgress",
+    "uk": "В процесі",
+    "en": "In progress"
+  },
+  {
+    "key": "badgeLocked",
+    "uk": "Заблоковано",
+    "en": "Locked"
+  },
+  {
+    "key": "badgeWaterBalance",
+    "uk": "Водний баланс",
+    "en": "Water balance"
+  },
+  {
+    "key": "badgesTab",
+    "uk": "Відзнаки",
+    "en": "Badges"
+  },
+  {
+    "key": "barcodeProductNotFound",
+    "uk": "Продукт не знайдено. Спробуйте ввести вручну.",
+    "en": "Product not found. Try entering it manually."
+  },
+  {
+    "key": "barcodeTooltip",
+    "uk": "Штрихкод",
+    "en": "Barcode"
+  },
+  {
+    "key": "biceps",
+    "uk": "Біцепс",
+    "en": "Biceps"
+  },
+  {
+    "key": "bmi",
+    "uk": "ІМТ",
+    "en": "BMI"
+  },
+  {
+    "key": "bmiDialogTitle",
+    "uk": "Індекс маси тіла (ІМТ)",
+    "en": "Body mass index (BMI)"
+  },
+  {
+    "key": "bmiFormula",
+    "uk": "ІМТ = вага (кг) / зріст² (м)",
+    "en": "BMI = weight (kg) / height² (m)"
+  },
+  {
+    "key": "bmiNormal",
+    "uk": "Норма",
+    "en": "Normal"
+  },
+  {
+    "key": "bmiObese",
+    "uk": "Ожиріння",
+    "en": "Obesity"
+  },
+  {
+    "key": "bmiOverweight",
+    "uk": "Надмірна вага",
+    "en": "Overweight"
+  },
+  {
+    "key": "bmiRangeRow",
+    "uk": "{range} — {label}",
+    "en": "{range} — {label}"
+  },
+  {
+    "key": "bmiUnderweight",
+    "uk": "Недостатня вага",
+    "en": "Underweight"
+  },
+  {
+    "key": "bodyMeasurements",
+    "uk": "Виміри тіла",
+    "en": "Body measurements"
+  },
+  {
+    "key": "calf",
+    "uk": "Гомілка",
+    "en": "Calf"
+  },
+  {
+    "key": "calories",
+    "uk": "Калорії",
+    "en": "Calories"
+  },
+  {
+    "key": "caloriesChart",
+    "uk": "Калорії",
+    "en": "Calories"
+  },
+  {
+    "key": "caloriesKcal",
+    "uk": "🔥 Калорії (ккал)",
+    "en": "🔥 Calories (kcal)"
+  },
+  {
+    "key": "cancel",
+    "uk": "Скасувати",
+    "en": "Cancel"
+  },
+  {
+    "key": "carbs",
+    "uk": "Вуглеводи",
+    "en": "Carbs"
+  },
+  {
+    "key": "carbsG",
+    "uk": "🌾 Вуглеводи (г)",
+    "en": "🌾 Carbs (g)"
+  },
+  {
+    "key": "carbsShort",
+    "uk": "вугл.",
+    "en": "carbs"
+  },
+  {
+    "key": "changeQuantity",
+    "uk": "Змінити кількість",
+    "en": "Change amount"
+  },
+  {
+    "key": "chest",
+    "uk": "Груди",
+    "en": "Chest"
+  },
+  {
+    "key": "cholesterolMg",
+    "uk": "Холестерин (мг)",
+    "en": "Cholesterol (mg)"
+  },
+  {
+    "key": "close",
+    "uk": "Закрити",
+    "en": "Close"
+  },
+  {
+    "key": "consumptionLabel",
+    "uk": "Споживання",
+    "en": "Consumed"
+  },
+  {
+    "key": "cookingTab",
+    "uk": "Приготування",
+    "en": "Instructions"
+  },
+  {
+    "key": "createCustomDish",
+    "uk": "Створити власну страву",
+    "en": "Create custom dish"
+  },
+  {
+    "key": "createDishTitle",
+    "uk": "Створити страву",
+    "en": "Create dish"
+  },
+  {
+    "key": "dataUnavailable",
+    "uk": "Дані недоступні",
+    "en": "Data unavailable"
+  },
+  {
+    "key": "datePickerHelp",
+    "uk": "Оберіть день",
+    "en": "Select a day"
+  },
+  {
+    "key": "defaultDishName",
+    "uk": "Страва",
+    "en": "Dish"
+  },
+  {
+    "key": "delete",
+    "uk": "Видалити",
+    "en": "Delete"
+  },
+  {
+    "key": "deleted",
+    "uk": "Видалено",
+    "en": "Deleted"
+  },
+  {
+    "key": "detailedNutrients",
+    "uk": "Детальні поживні речовини",
+    "en": "Detailed nutrients"
+  },
+  {
+    "key": "detailsTooltip",
+    "uk": "Деталі",
+    "en": "Details"
+  },
+  {
+    "key": "diaryToday",
+    "uk": "Щоденник сьогодні",
+    "en": "Today's diary"
+  },
+  {
+    "key": "diaryTodaySelected",
+    "uk": "✓ Щоденник сьогодні",
+    "en": "✓ Today's diary"
+  },
+  {
+    "key": "dishNameHint",
+    "uk": "Назва страви",
+    "en": "Dish name"
+  },
+  {
+    "key": "dishSaved",
+    "uk": "Страву збережено!",
+    "en": "Dish saved!"
+  },
+  {
+    "key": "done",
+    "uk": "Готово",
+    "en": "Done"
+  },
+  {
+    "key": "emptyMeal",
+    "uk": "Поки порожньо",
+    "en": "Empty for now"
+  },
+  {
+    "key": "entrySubtitle",
+    "uk": "{name} • {calories} ккал",
+    "en": "{name} • {calories} kcal"
+  },
+  {
+    "key": "entrySubtitleWithGrams",
+    "uk": "{name} — {grams}г • {calories} ккал",
+    "en": "{name} — {grams}g • {calories} kcal"
+  },
+  {
+    "key": "fat",
+    "uk": "Жири",
+    "en": "Fat"
+  },
+  {
+    "key": "fatG",
+    "uk": "🧈 Жири (г)",
+    "en": "🧈 Fat (g)"
+  },
+  {
+    "key": "fatsShort",
+    "uk": "жири",
+    "en": "fat"
+  },
+  {
+    "key": "favourites",
+    "uk": "Улюблені",
+    "en": "Favorites"
+  },
+  {
+    "key": "fiber",
+    "uk": "Волокна",
+    "en": "Fiber"
+  },
+  {
+    "key": "fiberG",
+    "uk": "Волокна (г)",
+    "en": "Fiber (g)"
+  },
+  {
+    "key": "foodAddedToMeal",
+    "uk": "{name} додано до {meal}",
+    "en": "{name} added to {meal}"
+  },
+  {
+    "key": "foodAdditivesTab",
+    "uk": "ХАРЧОВІ ДОБАВКИ",
+    "en": "FOOD ADDITIVES"
+  },
+  {
+    "key": "frequentSearches",
+    "uk": "Найчастіші запити",
+    "en": "Most frequent"
+  },
+  {
+    "key": "friendFallback",
+    "uk": "друже",
+    "en": "friend"
+  },
+  {
+    "key": "goal",
+    "uk": "Ціль",
+    "en": "Goal"
+  },
+  {
+    "key": "gotIt",
+    "uk": "Зрозуміло",
+    "en": "Got it"
+  },
+  {
+    "key": "gramsLabel",
+    "uk": "Грами",
+    "en": "Grams"
+  },
+  {
+    "key": "height",
+    "uk": "Зріст",
+    "en": "Height"
+  },
+  {
+    "key": "heightValue",
+    "uk": "{value} см",
+    "en": "{value} cm"
+  },
+  {
+    "key": "hips",
+    "uk": "Стегна",
+    "en": "Hips"
+  },
+  {
+    "key": "howManyGrams",
+    "uk": "Скільки грам додати?",
+    "en": "How many grams to add?"
+  },
+  {
+    "key": "ingredientLine",
+    "uk": "{grams}г · {kcal} ккал",
+    "en": "{grams}g · {kcal} kcal"
+  },
+  {
+    "key": "ingredients",
+    "uk": "Інгредієнти",
+    "en": "Ingredients"
+  },
+  {
+    "key": "ingredientsTab",
+    "uk": "Інгредієнти",
+    "en": "Ingredients"
+  },
+  {
+    "key": "kcalPer100g",
+    "uk": "{kcal} ккал / 100 г",
+    "en": "{kcal} kcal / 100 g"
+  },
+  {
+    "key": "kcalPerServing",
+    "uk": "{calories} ккал / порція",
+    "en": "{calories} kcal / serving"
+  },
+  {
+    "key": "kcalRing",
+    "uk": "{consumed} / {limit} ккал",
+    "en": "{consumed} / {limit} kcal"
+  },
+  {
+    "key": "kcalShort",
+    "uk": "ккал",
+    "en": "kcal"
+  },
+  {
+    "key": "kcalValue",
+    "uk": "{value} ккал",
+    "en": "{value} kcal"
+  },
+  {
+    "key": "logParameters",
+    "uk": "Запис параметрів",
+    "en": "Log parameters"
+  },
+  {
+    "key": "logViaApri",
+    "uk": "Записати через Apri",
+    "en": "Log via Apri"
+  },
+  {
+    "key": "logViaApriSubtitle",
+    "uk": "Фото та оцінка нейромережею",
+    "en": "Photo and AI estimate"
+  },
+  {
+    "key": "logWeight",
+    "uk": "Записати вагу",
+    "en": "Log weight"
+  },
+  {
+    "key": "logWeightManual",
+    "uk": "Ввести вагу вручну",
+    "en": "Enter weight manually"
+  },
+  {
+    "key": "macroCarbsInfo",
+    "uk": "Рекомендована ціль береться з вашого профілю (users/targetCarbsG).",
+    "en": "The recommended target comes from your profile (users/targetCarbsG)."
+  },
+  {
+    "key": "macroCarbsShort",
+    "uk": "ВУГЛ",
+    "en": "CARB"
+  },
+  {
+    "key": "macroCarbsTitle",
+    "uk": "Вуглеводи",
+    "en": "Carbs"
+  },
+  {
+    "key": "macroFatInfo",
+    "uk": "Рекомендована ціль береться з вашого профілю (users/targetFatG).",
+    "en": "The recommended target comes from your profile (users/targetFatG)."
+  },
+  {
+    "key": "macroFatShort",
+    "uk": "ЖИР",
+    "en": "FAT"
+  },
+  {
+    "key": "macroFatTitle",
+    "uk": "Жири",
+    "en": "Fat"
+  },
+  {
+    "key": "macroProteinInfo",
+    "uk": "Рекомендована ціль береться з вашого профілю (users/targetProteinG).",
+    "en": "The recommended target comes from your profile (users/targetProteinG)."
+  },
+  {
+    "key": "macroProteinShort",
+    "uk": "БІЛ",
+    "en": "PROT"
+  },
+  {
+    "key": "macroProteinTitle",
+    "uk": "Білки",
+    "en": "Protein"
+  },
+  {
+    "key": "macroRow",
+    "uk": "{label}: {current}/{goal}г",
+    "en": "{label}: {current}/{goal}g"
+  },
+  {
+    "key": "macroValue",
+    "uk": "{label}: {value} г",
+    "en": "{label}: {value} g"
+  },
+  {
+    "key": "mainNutrients",
+    "uk": "Основні поживні речовини",
+    "en": "Main nutrients"
+  },
+  {
+    "key": "manualEntry",
+    "uk": "Записати значення",
+    "en": "Log values"
+  },
+  {
+    "key": "manualEntryTitle",
+    "uk": "Записати значення",
+    "en": "Log values"
+  },
+  {
+    "key": "mealBreakfast",
+    "uk": "Сніданок",
+    "en": "Breakfast"
+  },
+  {
+    "key": "mealDinner",
+    "uk": "Вечеря",
+    "en": "Dinner"
+  },
+  {
+    "key": "mealLunch",
+    "uk": "Обід",
+    "en": "Lunch"
+  },
+  {
+    "key": "mealSnack",
+    "uk": "Перекус",
+    "en": "Snack"
+  },
+  {
+    "key": "mealSnack2",
+    "uk": "Другий перекус",
+    "en": "Second snack"
+  },
+  {
+    "key": "mealSnack3",
+    "uk": "Третій перекус",
+    "en": "Third snack"
+  },
+  {
+    "key": "mealTypeLabel",
+    "uk": "Прийом їжі",
+    "en": "Meal"
+  },
+  {
+    "key": "mealsSectionTitle",
+    "uk": "Прийоми їжі",
+    "en": "Meals"
+  },
+  {
+    "key": "measurementsSection",
+    "uk": "Вимірювання",
+    "en": "Measurements"
+  },
+  {
+    "key": "myDishes",
+    "uk": "Мої страви",
+    "en": "My dishes"
+  },
+  {
+    "key": "myDishesSelected",
+    "uk": "✓ Мої страви",
+    "en": "✓ My dishes"
+  },
+  {
+    "key": "myMetrics",
+    "uk": "Мої показники",
+    "en": "My metrics"
+  },
+  {
+    "key": "myProgress",
+    "uk": "Мій прогрес",
+    "en": "My progress"
+  },
+  {
+    "key": "neck",
+    "uk": "Шия",
+    "en": "Neck"
+  },
+  {
+    "key": "newGramsTitle",
+    "uk": "Нові грами",
+    "en": "New grams"
+  },
+  {
+    "key": "noCaloriesPer100g",
+    "uk": "Немає даних про калорії на 100 г",
+    "en": "No calorie data per 100 g"
+  },
+  {
+    "key": "noSavedDishes",
+    "uk": "У журналі ще немає збережених страв.",
+    "en": "No saved dishes in your journal yet."
+  },
+  {
+    "key": "notEnoughChartData",
+    "uk": "Недостатньо даних для графіка",
+    "en": "Not enough data for chart"
+  },
+  {
+    "key": "notEnoughData",
+    "uk": "Недостатньо даних",
+    "en": "Not enough data"
+  },
+  {
+    "key": "nothingFound",
+    "uk": "Нічого не знайдено",
+    "en": "Nothing found"
+  },
+  {
+    "key": "nutritionPer100g",
+    "uk": "Харчова цінність (на 100г)",
+    "en": "Nutrition (per 100 g)"
+  },
+  {
+    "key": "nutritionalValueTab",
+    "uk": "ХАРЧОВА ЦІННІСТЬ",
+    "en": "NUTRITION FACTS"
+  },
+  {
+    "key": "ok",
+    "uk": "OK",
+    "en": "OK"
+  },
+  {
+    "key": "parametersUpdated",
+    "uk": "Параметри успішно оновлено!",
+    "en": "Parameters updated successfully!"
+  },
+  {
+    "key": "period30d",
+    "uk": "30д",
+    "en": "30d"
+  },
+  {
+    "key": "period7d",
+    "uk": "7д",
+    "en": "7d"
+  },
+  {
+    "key": "period90d",
+    "uk": "90д",
+    "en": "90d"
+  },
+  {
+    "key": "periodAll",
+    "uk": "Все",
+    "en": "All"
+  },
+  {
+    "key": "potassiumMg",
+    "uk": "Калій (мг)",
+    "en": "Potassium (mg)"
+  },
+  {
+    "key": "productOrDishNameHint",
+    "uk": "Назва продукту або страви",
+    "en": "Product or dish name"
+  },
+  {
+    "key": "productsMinChars",
+    "uk": "Введіть щонайменше 2 символи в полі пошуку, щоб знайти продукти в Open Food Facts.",
+    "en": "Enter at least 2 characters to search Open Food Facts."
+  },
+  {
+    "key": "protein",
+    "uk": "Білки",
+    "en": "Protein"
+  },
+  {
+    "key": "proteinG",
+    "uk": "🥩 Білки (г)",
+    "en": "🥩 Protein (g)"
+  },
+  {
+    "key": "proteinsShort",
+    "uk": "білки",
+    "en": "protein"
+  },
+  {
+    "key": "quantity",
+    "uk": "Кількість",
+    "en": "Amount"
+  },
+  {
+    "key": "quantityUpdated",
+    "uk": "Кількість оновлено",
+    "en": "Amount updated"
+  },
+  {
+    "key": "quickAdd",
+    "uk": "Додати",
+    "en": "Add"
+  },
+  {
+    "key": "quickApri",
+    "uk": "Apri",
+    "en": "Apri"
+  },
+  {
+    "key": "quickBarcode",
+    "uk": "Штрихкод",
+    "en": "Barcode"
+  },
+  {
+    "key": "quickPhoto",
+    "uk": "Фото",
+    "en": "Photo"
+  },
+  {
+    "key": "recentSearches",
+    "uk": "Недавні пошуки",
+    "en": "Recent searches"
+  },
+  {
+    "key": "recipeMacrosLine",
+    "uk": "{calories} ккал на порцію · Б {protein} г · Ж {fat} г · В {carbs} г",
+    "en": "{calories} kcal per serving · P {protein} g · F {fat} g · C {carbs} g"
+  },
+  {
+    "key": "recipeNotFound",
+    "uk": "Рецепт не знайдено",
+    "en": "Recipe not found"
+  },
+  {
+    "key": "recipeTitle",
+    "uk": "Рецепт",
+    "en": "Recipe"
+  },
+  {
+    "key": "retry",
+    "uk": "Повторити",
+    "en": "Retry"
+  },
+  {
+    "key": "returnToToday",
+    "uk": "Повернутись до сьогодні",
+    "en": "Return to today"
+  },
+  {
+    "key": "saturatedFatG",
+    "uk": "Насичені жири (г)",
+    "en": "Saturated fat (g)"
+  },
+  {
+    "key": "save",
+    "uk": "Зберегти",
+    "en": "Save"
+  },
+  {
+    "key": "saveDish",
+    "uk": "Зберегти страву",
+    "en": "Save dish"
+  },
+  {
+    "key": "saveMeasurements",
+    "uk": "Зберегти виміри",
+    "en": "Save measurements"
+  },
+  {
+    "key": "saveMeasurementsFailed",
+    "uk": "Не вдалося зберегти виміри. Спробуйте ще раз.",
+    "en": "Could not save measurements. Please try again."
+  },
+  {
+    "key": "saveTo",
+    "uk": "Зберегти в",
+    "en": "Save to"
+  },
+  {
+    "key": "saveWorkout",
+    "uk": "Зберегти тренування",
+    "en": "Save workout"
+  },
+  {
+    "key": "saved",
+    "uk": "Збережено",
+    "en": "Saved"
+  },
+  {
+    "key": "savedExclamation",
+    "uk": "Збережено!",
+    "en": "Saved!"
+  },
+  {
+    "key": "searchEmptyHint",
+    "uk": "Почніть з пошуку або оберіть продукт на інших вкладках.",
+    "en": "Start searching or pick a product on other tabs."
+  },
+  {
+    "key": "searchHint",
+    "uk": "Шукати продукти, страви, рецепти...",
+    "en": "Search products, dishes, recipes..."
+  },
+  {
+    "key": "selectActivity",
+    "uk": "Оберіть активність",
+    "en": "Select an activity"
+  },
+  {
+    "key": "serving100g",
+    "uk": "100 г",
+    "en": "100 g"
+  },
+  {
+    "key": "serving100ml",
+    "uk": "100 мл",
+    "en": "100 ml"
+  },
+  {
+    "key": "serving10g",
+    "uk": "10 г",
+    "en": "10 g"
+  },
+  {
+    "key": "serving150g",
+    "uk": "150 г",
+    "en": "150 g"
+  },
+  {
+    "key": "serving200g",
+    "uk": "200 г",
+    "en": "200 g"
+  },
+  {
+    "key": "serving250g",
+    "uk": "250 г",
+    "en": "250 g"
+  },
+  {
+    "key": "serving250ml",
+    "uk": "250 мл",
+    "en": "250 ml"
+  },
+  {
+    "key": "serving50g",
+    "uk": "50 г",
+    "en": "50 g"
+  },
+  {
+    "key": "serving50ml",
+    "uk": "50 мл",
+    "en": "50 ml"
+  },
+  {
+    "key": "serving5g",
+    "uk": "5 г",
+    "en": "5 g"
+  },
+  {
+    "key": "servingEggLarge70",
+    "uk": "велике (70 г)",
+    "en": "large (70 g)"
+  },
+  {
+    "key": "servingEggPiece55",
+    "uk": "штука (55 г)",
+    "en": "piece (55 g)"
+  },
+  {
+    "key": "servingGlass200",
+    "uk": "склянка (200 мл)",
+    "en": "glass (200 ml)"
+  },
+  {
+    "key": "servingHandful30",
+    "uk": "жменя (30 г)",
+    "en": "handful (30 g)"
+  },
+  {
+    "key": "servingPiece150",
+    "uk": "штука (150 г)",
+    "en": "piece (150 g)"
+  },
+  {
+    "key": "servingPortion100",
+    "uk": "порція (100 г)",
+    "en": "serving (100 g)"
+  },
+  {
+    "key": "servingPortion150",
+    "uk": "порція (150 г)",
+    "en": "serving (150 g)"
+  },
+  {
+    "key": "servingPortion200",
+    "uk": "порція (200 г)",
+    "en": "serving (200 g)"
+  },
+  {
+    "key": "servingPortion50",
+    "uk": "порція (50 г)",
+    "en": "serving (50 g)"
+  },
+  {
+    "key": "servingRecipePortion",
+    "uk": "порція рецепту",
+    "en": "recipe serving"
+  },
+  {
+    "key": "servingSlice20",
+    "uk": "скибочка (20 г)",
+    "en": "slice (20 g)"
+  },
+  {
+    "key": "servingSlice30",
+    "uk": "скибочка (30 г)",
+    "en": "slice (30 g)"
+  },
+  {
+    "key": "servingSlice50",
+    "uk": "скибочка (50 г)",
+    "en": "slice (50 g)"
+  },
+  {
+    "key": "servingUnitG",
+    "uk": "г",
+    "en": "g"
+  },
+  {
+    "key": "servingUnitMl",
+    "uk": "мл",
+    "en": "ml"
+  },
+  {
+    "key": "servingsCount",
+    "uk": "Кількість порцій:",
+    "en": "Number of servings:"
+  },
+  {
+    "key": "servingsShort",
+    "uk": "порц.",
+    "en": "serv."
+  },
+  {
+    "key": "sodiumMg",
+    "uk": "Натрій (мг)",
+    "en": "Sodium (mg)"
+  },
+  {
+    "key": "statisticsTab",
+    "uk": "Статистика",
+    "en": "Statistics"
+  },
+  {
+    "key": "sugarG",
+    "uk": "Цукор (г)",
+    "en": "Sugar (g)"
+  },
+  {
+    "key": "tabAll",
+    "uk": "Все",
+    "en": "All"
+  },
+  {
+    "key": "tabDishes",
+    "uk": "Страви",
+    "en": "Dishes"
+  },
+  {
+    "key": "tabProducts",
+    "uk": "Продукти",
+    "en": "Products"
+  },
+  {
+    "key": "tabRecipes",
+    "uk": "Рецепти",
+    "en": "Recipes"
+  },
+  {
+    "key": "tapToUpdate",
+    "uk": "Натисни щоб оновити",
+    "en": "Tap to update"
+  },
+  {
+    "key": "todayShort",
+    "uk": "Сьог",
+    "en": "Today"
+  },
+  {
+    "key": "totalDishWeight",
+    "uk": "г — загальна вага страви",
+    "en": "g — total dish weight"
+  },
+  {
+    "key": "unitCm",
+    "uk": "см",
+    "en": "cm"
+  },
+  {
+    "key": "unitG",
+    "uk": "г",
+    "en": "g"
+  },
+  {
+    "key": "unitGram",
+    "uk": "г",
+    "en": "g"
+  },
+  {
+    "key": "unitKg",
+    "uk": "кг",
+    "en": "kg"
+  },
+  {
+    "key": "unitL",
+    "uk": "л",
+    "en": "L"
+  },
+  {
+    "key": "unitLabel",
+    "uk": "Одиниця",
+    "en": "Unit"
+  },
+  {
+    "key": "unitMl",
+    "uk": "мл",
+    "en": "ml"
+  },
+  {
+    "key": "unitPiece",
+    "uk": "штука",
+    "en": "piece"
+  },
+  {
+    "key": "unitServing",
+    "uk": "порція",
+    "en": "serving"
+  },
+  {
+    "key": "userNotAuthorized",
+    "uk": "Користувач не авторизований",
+    "en": "User is not signed in"
+  },
+  {
+    "key": "waist",
+    "uk": "Талія",
+    "en": "Waist"
+  },
+  {
+    "key": "waterAdd250",
+    "uk": "+250 мл",
+    "en": "+250 ml"
+  },
+  {
+    "key": "waterAdd500",
+    "uk": "+500 мл",
+    "en": "+500 ml"
+  },
+  {
+    "key": "waterChart",
+    "uk": "Вода",
+    "en": "Water"
+  },
+  {
+    "key": "waterProgress",
+    "uk": "{percent}% цілі · {ml} мл",
+    "en": "{percent}% of goal · {ml} ml"
+  },
+  {
+    "key": "waterTitle",
+    "uk": "Вода",
+    "en": "Water"
+  },
+  {
+    "key": "weekdayFri",
+    "uk": "Пт",
+    "en": "Fri"
+  },
+  {
+    "key": "weekdayMon",
+    "uk": "Пн",
+    "en": "Mon"
+  },
+  {
+    "key": "weekdaySat",
+    "uk": "Сб",
+    "en": "Sat"
+  },
+  {
+    "key": "weekdaySun",
+    "uk": "Нд",
+    "en": "Sun"
+  },
+  {
+    "key": "weekdayThu",
+    "uk": "Чт",
+    "en": "Thu"
+  },
+  {
+    "key": "weekdayTue",
+    "uk": "Вт",
+    "en": "Tue"
+  },
+  {
+    "key": "weekdayWed",
+    "uk": "Ср",
+    "en": "Wed"
+  },
+  {
+    "key": "weight",
+    "uk": "Вага",
+    "en": "Weight"
+  },
+  {
+    "key": "weightExample",
+    "uk": "Наприклад 72.5",
+    "en": "For example 72.5"
+  },
+  {
+    "key": "weightKgTitle",
+    "uk": "Вага, кг",
+    "en": "Weight, kg"
+  },
+  {
+    "key": "weightValue",
+    "uk": "{value} кг",
+    "en": "{value} kg"
+  },
+  {
+    "key": "yourBmi",
+    "uk": "Ваш ІМТ: {value} — {label}",
+    "en": "Your BMI: {value} — {label}"
+  }
+]

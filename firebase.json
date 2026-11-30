@@ -1,0 +1,36 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "aprigoal",
+          "appId": "1:631770129893:android:a056265cd778d14060bb0c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "aprigoal",
+          "configurations": {
+            "android": "1:631770129893:android:a056265cd778d14060bb0c",
+            "ios": "1:631770129893:ios:8202890e8ada529560bb0c",
+            "macos": "1:631770129893:ios:8202890e8ada529560bb0c",
+            "web": "1:631770129893:web:c65c0b2cb520476660bb0c",
+            "windows": "1:631770129893:web:fe1ba18cf80e401d60bb0c"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

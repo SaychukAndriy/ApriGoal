@@ -1,0 +1,527 @@
+[
+  {
+    "key": "visionAddFoodButton",
+    "uk": "+ Додати",
+    "en": "+ Add"
+  },
+  {
+    "key": "visionAddFoodFailedGeneric",
+    "uk": "Не вдалося записати страву — уточни назву та калорії.",
+    "en": "Could not log dish — clarify name and calories."
+  },
+  {
+    "key": "visionAddFoodFailedNamed",
+    "uk": "Не знайшов «{food}» і немає коректних даних для запису. Спробуй «Рецепти» або додай калорії.",
+    "en": "Couldn't find \"{food}\" and no valid data to log. Try \"Recipes\" or add calories."
+  },
+  {
+    "key": "visionAskGramsDefault",
+    "uk": "Напиши, будь ласка, скільки грам або порцій — число або «тарілка», «порція», «склянка».",
+    "en": "Please say how many grams or portions — a number or \"plate\", \"serving\", \"glass\"."
+  },
+  {
+    "key": "visionAskGramsFood",
+    "uk": "Скільки грам «{food}» ти зʼїв? Можна просто число.",
+    "en": "How many grams of \"{food}\" did you eat? A number is fine."
+  },
+  {
+    "key": "visionAskGramsGeneric",
+    "uk": "Скільки грам або якої порції? Напиши число або «тарілка», «порція».",
+    "en": "How many grams or what portion? Enter a number or \"plate\", \"serving\"."
+  },
+  {
+    "key": "visionAskGramsQuestion",
+    "uk": "Скільки грам {food} ти зʼїв?",
+    "en": "How many grams of {food} did you eat?"
+  },
+  {
+    "key": "visionCamera",
+    "uk": "Камера",
+    "en": "Camera"
+  },
+  {
+    "key": "visionClipboardEmpty",
+    "uk": "(Повідомлення без тексту)",
+    "en": "(Message with no text)"
+  },
+  {
+    "key": "visionClipboardPhoto",
+    "uk": "(Фото)",
+    "en": "(Photo)"
+  },
+  {
+    "key": "visionClose",
+    "uk": "Закрити",
+    "en": "Close"
+  },
+  {
+    "key": "visionConfirmCancelled",
+    "uk": "Добре, не записую.",
+    "en": "OK, I won't log it."
+  },
+  {
+    "key": "visionCopied",
+    "uk": "Скопійовано",
+    "en": "Copied"
+  },
+  {
+    "key": "visionCopy",
+    "uk": "Копіювати",
+    "en": "Copy"
+  },
+  {
+    "key": "visionCopyMealFailed",
+    "uk": "Не вдалося скопіювати прийом їжі. Перевір дати та назву прийому.",
+    "en": "Could not copy the meal. Check dates and meal name."
+  },
+  {
+    "key": "visionCopyMealRange",
+    "uk": "Скопіював {meal} з {sourceDate} на {days} днів ({fromDate} — {toDate}, {perDay} поз./день, {mode}).",
+    "en": "Copied {meal} from {sourceDate} to {days} days ({fromDate} — {toDate}, {perDay} items/day, {mode})."
+  },
+  {
+    "key": "visionCopyMealSingle",
+    "uk": "{verb} {meal} з {sourceDate} на {targetDate} ({count} {countLabel}).",
+    "en": "{verb} {meal} from {sourceDate} to {targetDate} ({count} {countLabel})."
+  },
+  {
+    "key": "visionCopyMealSourceEmpty",
+    "uk": "У {meal} за {date} немає записів — нічого копіювати.",
+    "en": "No entries in {meal} on {date} — nothing to copy."
+  },
+  {
+    "key": "visionCopyModeAppend",
+    "uk": "додавання",
+    "en": "append"
+  },
+  {
+    "key": "visionCopyModeReplace",
+    "uk": "заміна",
+    "en": "replace"
+  },
+  {
+    "key": "visionCopyVerbAppend",
+    "uk": "Додав",
+    "en": "Added"
+  },
+  {
+    "key": "visionCopyVerbReplace",
+    "uk": "Поставив",
+    "en": "Set"
+  },
+  {
+    "key": "visionCreateDishFailed",
+    "uk": "Не вдалося створити страву — перевір інгредієнти та грамовки.",
+    "en": "Could not create dish — check ingredients and amounts."
+  },
+  {
+    "key": "visionCreateDishNeedIngredients",
+    "uk": "Потрібні назва страви та інгредієнти з грамами.",
+    "en": "Dish name and ingredients with grams are required."
+  },
+  {
+    "key": "visionDefaultDishName",
+    "uk": "Страва",
+    "en": "Dish"
+  },
+  {
+    "key": "visionDefaultFoodName",
+    "uk": "цієї їжі",
+    "en": "this food"
+  },
+  {
+    "key": "visionDefaultPhotoFoodName",
+    "uk": "Страва з фото",
+    "en": "Food from photo"
+  },
+  {
+    "key": "visionDisclaimer",
+    "uk": "Apri — AI-асистент. Може помилятися. Поради не замінюють консультацію лікаря.",
+    "en": "Apri is an AI assistant. It can make mistakes. Advice does not replace medical consultation."
+  },
+  {
+    "key": "visionDishCreatedGeneric",
+    "uk": "Страву створено!",
+    "en": "Dish created!"
+  },
+  {
+    "key": "visionDishCreatedNamed",
+    "uk": "Страву «{name}» створено!",
+    "en": "Dish \"{name}\" created!"
+  },
+  {
+    "key": "visionDishSavedGeneric",
+    "uk": "Страву збережено в «Мої страви».",
+    "en": "Dish saved to \"My dishes\"."
+  },
+  {
+    "key": "visionDishSavedNamed",
+    "uk": "Страву «{name}» збережено в «Мої страви».",
+    "en": "Dish \"{name}\" saved to \"My dishes\"."
+  },
+  {
+    "key": "visionEdit",
+    "uk": "Редагувати",
+    "en": "Edit"
+  },
+  {
+    "key": "visionErrorBadDate",
+    "uk": "Не вдалося розпізнати дату. Напиши ДД.ММ.РРРР або «сьогодні» / «вчора».",
+    "en": "Could not parse the date. Enter DD.MM.YYYY or \"today\" / \"yesterday\"."
+  },
+  {
+    "key": "visionErrorBadOffset",
+    "uk": "Некоректне зміщення днів.",
+    "en": "Invalid day offset."
+  },
+  {
+    "key": "visionErrorDuringRecord",
+    "uk": "Помилка під час запису. Спробуй ще раз.",
+    "en": "Error while logging. Try again."
+  },
+  {
+    "key": "visionErrorEmptyModelResponse",
+    "uk": "Порожня відповідь від моделі",
+    "en": "Empty response from the model"
+  },
+  {
+    "key": "visionErrorFutureDate",
+    "uk": "Дата не може бути в майбутньому. Обери сьогодні, вчора або минулу дату.",
+    "en": "Date cannot be in the future. Choose today, yesterday, or a past date."
+  },
+  {
+    "key": "visionErrorMissingApiKey",
+    "uk": "Додайте GEMINI_API_KEY через --dart-define=GEMINI_API_KEY=...",
+    "en": "Add GEMINI_API_KEY via --dart-define=GEMINI_API_KEY=..."
+  },
+  {
+    "key": "visionErrorNoMetrics",
+    "uk": "Немає жодного параметра для збереження. Додай хоча б одне число.",
+    "en": "No measurements to save. Add at least one value."
+  },
+  {
+    "key": "visionErrorNotAuthorized",
+    "uk": "Користувач не авторизований",
+    "en": "User is not signed in"
+  },
+  {
+    "key": "visionErrorRecordFoodNamed",
+    "uk": "Не зміг записати «{food}» з такими даними. Перевір базу або калорії.",
+    "en": "Could not log \"{food}\" with this data. Check the database or calories."
+  },
+  {
+    "key": "visionErrorRecordGeneric",
+    "uk": "Не вдалося записати — уточни назву або додай страву в «Рецепти».",
+    "en": "Could not log — clarify the name or add the dish in \"Recipes\"."
+  },
+  {
+    "key": "visionErrorSaveDataFailed",
+    "uk": "Не вдалося зберегти дані. Спробуй ще раз.",
+    "en": "Could not save data. Try again."
+  },
+  {
+    "key": "visionErrorUnsupportedFunction",
+    "uk": "Функція не підтримується.",
+    "en": "Function is not supported."
+  },
+  {
+    "key": "visionFoodAddedToJournal",
+    "uk": "{name} додано до щоденника!",
+    "en": "{name} added to your journal!"
+  },
+  {
+    "key": "visionFoodNotFoundGeneric",
+    "uk": "Не зміг знайти цю страву. Додай її вручну або через «Рецепти».",
+    "en": "Couldn't find this dish. Add it manually or via \"Recipes\"."
+  },
+  {
+    "key": "visionFoodNotFoundNamed",
+    "uk": "Не знайшов «{food}» у твоїх стравах і базі. Спробуй уточнити назву або «Рецепти».",
+    "en": "Couldn't find \"{food}\" in your dishes or database. Try clarifying the name or \"Recipes\"."
+  },
+  {
+    "key": "visionGallery",
+    "uk": "Галерея",
+    "en": "Gallery"
+  },
+  {
+    "key": "visionGramsValue",
+    "uk": "{value} г",
+    "en": "{value} g"
+  },
+  {
+    "key": "visionHeaderSubtitle",
+    "uk": "AI асистент",
+    "en": "AI assistant"
+  },
+  {
+    "key": "visionImageCuePhoto",
+    "uk": "фото",
+    "en": "photo"
+  },
+  {
+    "key": "visionInputHint",
+    "uk": "Написати Apri...",
+    "en": "Message Apri..."
+  },
+  {
+    "key": "visionKcalValue",
+    "uk": "{value} ккал",
+    "en": "{value} kcal"
+  },
+  {
+    "key": "visionMealGramsLine",
+    "uk": "{meal}  •  {grams} г",
+    "en": "{meal}  •  {grams} g"
+  },
+  {
+    "key": "visionMeasurementLabelBiceps",
+    "uk": "обхват біцепса",
+    "en": "biceps circumference"
+  },
+  {
+    "key": "visionMeasurementLabelCalf",
+    "uk": "обхват гомілки",
+    "en": "calf circumference"
+  },
+  {
+    "key": "visionMeasurementLabelChest",
+    "uk": "обхват грудей",
+    "en": "chest circumference"
+  },
+  {
+    "key": "visionMeasurementLabelGeneric",
+    "uk": "вимір",
+    "en": "measurement"
+  },
+  {
+    "key": "visionMeasurementLabelHips",
+    "uk": "обхват стегон",
+    "en": "hip circumference"
+  },
+  {
+    "key": "visionMeasurementLabelNeck",
+    "uk": "обхват шиї",
+    "en": "neck circumference"
+  },
+  {
+    "key": "visionMeasurementLabelWaist",
+    "uk": "обхват талії",
+    "en": "waist circumference"
+  },
+  {
+    "key": "visionMeasurementLabelWeight",
+    "uk": "вагу",
+    "en": "weight"
+  },
+  {
+    "key": "visionMeasurementSaveFailed",
+    "uk": "Не вдалося зберегти вимір.",
+    "en": "Could not save measurement."
+  },
+  {
+    "key": "visionMeasurementSavedLabel",
+    "uk": "Збережено {label}: {value}{unit}",
+    "en": "Saved {label}: {value}{unit}"
+  },
+  {
+    "key": "visionMeasurementsSaved",
+    "uk": "✓ Збережено на {date}: {details}.",
+    "en": "✓ Saved for {date}: {details}."
+  },
+  {
+    "key": "visionMetricBiceps",
+    "uk": "біцепс {value} см",
+    "en": "biceps {value} cm"
+  },
+  {
+    "key": "visionMetricCalf",
+    "uk": "гомілка {value} см",
+    "en": "calf {value} cm"
+  },
+  {
+    "key": "visionMetricChest",
+    "uk": "груди {value} см",
+    "en": "chest {value} cm"
+  },
+  {
+    "key": "visionMetricHips",
+    "uk": "стегна {value} см",
+    "en": "hips {value} cm"
+  },
+  {
+    "key": "visionMetricNeck",
+    "uk": "шия {value} см",
+    "en": "neck {value} cm"
+  },
+  {
+    "key": "visionMetricWaist",
+    "uk": "талія {value} см",
+    "en": "waist {value} cm"
+  },
+  {
+    "key": "visionMetricWeight",
+    "uk": "вага {value} кг",
+    "en": "weight {value} kg"
+  },
+  {
+    "key": "visionNo",
+    "uk": "Ні",
+    "en": "No"
+  },
+  {
+    "key": "visionNoPendingConfirmation",
+    "uk": "Немає очікуваного підтвердження.",
+    "en": "No pending confirmation."
+  },
+  {
+    "key": "visionPhotoAnalysisTitle",
+    "uk": "Аналіз фото",
+    "en": "Photo analysis"
+  },
+  {
+    "key": "visionPhotoFoodMacrosLine",
+    "uk": "~{grams} г  •  {calories} ккал",
+    "en": "~{grams} g  •  {calories} kcal"
+  },
+  {
+    "key": "visionPosPerDay",
+    "uk": "поз./день",
+    "en": "items/day"
+  },
+  {
+    "key": "visionPositionSingular",
+    "uk": "позиція",
+    "en": "item"
+  },
+  {
+    "key": "visionPositionsPlural",
+    "uk": "позицій",
+    "en": "items"
+  },
+  {
+    "key": "visionQuickChipAnalyzeDay",
+    "uk": "Проаналізуй мій день",
+    "en": "Analyze my day"
+  },
+  {
+    "key": "visionQuickChipAteEggBreakfast",
+    "uk": "З'їв яєчню на сніданок",
+    "en": "I had eggs for breakfast"
+  },
+  {
+    "key": "visionQuickChipCopyYesterdayBreakfast",
+    "uk": "Скопіюй вчорашній сніданок",
+    "en": "Copy yesterday's breakfast"
+  },
+  {
+    "key": "visionQuickChipLunchSuggestion",
+    "uk": "Що з'їсти на обід?",
+    "en": "What should I eat for lunch?"
+  },
+  {
+    "key": "visionQuickChipWeighedMorning",
+    "uk": "Вранці зважився",
+    "en": "I weighed myself this morning"
+  },
+  {
+    "key": "visionRecordToJournal",
+    "uk": "Записати в щоденник",
+    "en": "Log to journal"
+  },
+  {
+    "key": "visionRecordedFoodEnjoy",
+    "uk": "Записав «{food}» до {meal} — смачного!",
+    "en": "Logged \"{food}\" to {meal} — enjoy!"
+  },
+  {
+    "key": "visionRecordedFoodGrams",
+    "uk": "Записав «{food}» до {meal} — {grams} г.",
+    "en": "Logged \"{food}\" to {meal} — {grams} g."
+  },
+  {
+    "key": "visionRecordedToJournal",
+    "uk": "Записав у щоденник.",
+    "en": "Logged to your journal."
+  },
+  {
+    "key": "visionSaveFailedShort",
+    "uk": "Не вдалося зберегти.",
+    "en": "Could not save."
+  },
+  {
+    "key": "visionSavedShort",
+    "uk": "✓ Збережено.",
+    "en": "✓ Saved."
+  },
+  {
+    "key": "visionSavedToJournal",
+    "uk": "✅ Записано в щоденник!",
+    "en": "✅ Logged to journal!"
+  },
+  {
+    "key": "visionSavedToMyDishes",
+    "uk": "Збережено в «Мої страви»",
+    "en": "Saved to \"My dishes\""
+  },
+  {
+    "key": "visionSettingsSoon",
+    "uk": "Налаштування — незабаром",
+    "en": "Settings — coming soon"
+  },
+  {
+    "key": "visionSpeakNow",
+    "uk": "Говоріть…",
+    "en": "Speak…"
+  },
+  {
+    "key": "visionSpeechUnavailable",
+    "uk": "Розпізнавання мови недоступне",
+    "en": "Speech recognition is unavailable"
+  },
+  {
+    "key": "visionTodayStats",
+    "uk": "Ось статистика на сьогодні: {calories} ккал із приблизно {target} ккал (залишилось близько {left} ккал). Білки ~{protein} г, жири ~{fat} г, вуглеводи ~{carbs} г.",
+    "en": "Today's stats: {calories} kcal of about {target} kcal (about {left} kcal left). Protein ~{protein} g, fat ~{fat} g, carbs ~{carbs} g."
+  },
+  {
+    "key": "visionTypingAnalyzingDiet",
+    "uk": "Apri аналізує твій раціон...",
+    "en": "Apri is analyzing your diet..."
+  },
+  {
+    "key": "visionTypingCountingCalories",
+    "uk": "Apri рахує калорії...",
+    "en": "Apri is counting calories..."
+  },
+  {
+    "key": "visionTypingDefault",
+    "uk": "Apri пише відповідь...",
+    "en": "Apri is typing a reply..."
+  },
+  {
+    "key": "visionTypingRecordingJournal",
+    "uk": "Apri записує в щоденник...",
+    "en": "Apri is logging to your journal..."
+  },
+  {
+    "key": "visionTypingSearchingRecipes",
+    "uk": "Apri шукає рецепти...",
+    "en": "Apri is searching for recipes..."
+  },
+  {
+    "key": "visionUnknownConfirmationType",
+    "uk": "Невідомий тип підтвердження.",
+    "en": "Unknown confirmation type."
+  },
+  {
+    "key": "visionWelcomeMessage",
+    "uk": "Привіт! Я Apri — допомагаю з харчуванням і щоденником. Розкажи що їв сьогодні або запитай про калорії та вагу.\n\nНагадую: я можу помилятися; рішення про здоров'я — з лікарем.",
+    "en": "Hi! I'm Apri — I help with nutrition and your journal. Tell me what you ate today or ask about calories and weight.\n\nReminder: I can make mistakes; health decisions belong with your doctor."
+  },
+  {
+    "key": "visionYes",
+    "uk": "Так",
+    "en": "Yes"
+  }
+]

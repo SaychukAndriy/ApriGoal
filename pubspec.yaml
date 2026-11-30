@@ -1,0 +1,43 @@
+name: aprigoal
+description: "ApriGoal — фітнес-додаток з Візією Дня (AI-рекомендації)."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  intl: any
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  google_sign_in: ^6.2.1
+  cloud_firestore: ^5.0.0
+  flutter_bloc: ^8.1.6
+  go_router: ^14.0.0
+  app_links: ^6.0.0
+  fl_chart: ^0.69.0
+  google_generative_ai: ^0.4.0
+  speech_to_text: ^7.0.0
+  image_picker: ^1.1.2
+  mobile_scanner: ^7.0.0
+  http: ^1.2.2
+  shared_preferences: ^2.2.3
+  flutter_local_notifications: ^18.0.0
+  timezone: ^0.9.4
+  phosphor_flutter: 2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true

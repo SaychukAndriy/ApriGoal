@@ -1,0 +1,887 @@
+[
+  {
+    "key": "barcodeScannerHint",
+    "uk": "Наведи камеру на штрихкод",
+    "en": "Point the camera at the barcode"
+  },
+  {
+    "key": "barcodeScannerTitle",
+    "uk": "Сканування штрихкоду",
+    "en": "Barcode scanning"
+  },
+  {
+    "key": "createGoalDeadline",
+    "uk": "Дедлайн",
+    "en": "Deadline"
+  },
+  {
+    "key": "createGoalDescriptionLabel",
+    "uk": "Опис",
+    "en": "Description"
+  },
+  {
+    "key": "createGoalNameLabel",
+    "uk": "Назва",
+    "en": "Name"
+  },
+  {
+    "key": "createGoalSubmit",
+    "uk": "Створити ціль",
+    "en": "Create goal"
+  },
+  {
+    "key": "createGoalTargetLabel",
+    "uk": "Цільове значення",
+    "en": "Target value"
+  },
+  {
+    "key": "createGoalTitle",
+    "uk": "Нова ціль",
+    "en": "New goal"
+  },
+  {
+    "key": "createGoalTypeCalories",
+    "uk": "Ккал",
+    "en": "Kcal"
+  },
+  {
+    "key": "createGoalTypeCustom",
+    "uk": "Своя",
+    "en": "Custom"
+  },
+  {
+    "key": "createGoalTypeWater",
+    "uk": "Вода",
+    "en": "Water"
+  },
+  {
+    "key": "createGoalTypeWeight",
+    "uk": "Вага",
+    "en": "Weight"
+  },
+  {
+    "key": "createGoalTypeWorkout",
+    "uk": "Трен",
+    "en": "Workout"
+  },
+  {
+    "key": "createGoalUnitCustom",
+    "uk": "од.",
+    "en": "units"
+  },
+  {
+    "key": "createGoalUnitGlasses",
+    "uk": "склянок",
+    "en": "glasses"
+  },
+  {
+    "key": "createGoalUnitKcal",
+    "uk": "ккал",
+    "en": "kcal"
+  },
+  {
+    "key": "createGoalUnitKg",
+    "uk": "кг",
+    "en": "kg"
+  },
+  {
+    "key": "createGoalUnitLabel",
+    "uk": "Одиниці",
+    "en": "Units"
+  },
+  {
+    "key": "createGoalUnitTimes",
+    "uk": "разів",
+    "en": "times"
+  },
+  {
+    "key": "createGoalValidation",
+    "uk": "Заповніть назву та ціль",
+    "en": "Fill in the name and target"
+  },
+  {
+    "key": "foodDetailAdd",
+    "uk": "Додати",
+    "en": "Add"
+  },
+  {
+    "key": "foodDetailAddIngredient",
+    "uk": "Додати інгредієнт",
+    "en": "Add ingredient"
+  },
+  {
+    "key": "foodDetailAddIngredientRequired",
+    "uk": "Додай хоча б один інгредієнт.",
+    "en": "Add at least one ingredient."
+  },
+  {
+    "key": "foodDetailAddToJournal",
+    "uk": "✓ Додати до щоденника",
+    "en": "✓ Add to journal"
+  },
+  {
+    "key": "foodDetailAddedToJournal",
+    "uk": "Додано до щоденника",
+    "en": "Added to journal"
+  },
+  {
+    "key": "foodDetailAmountLabel",
+    "uk": "Кількість",
+    "en": "Amount"
+  },
+  {
+    "key": "foodDetailCancel",
+    "uk": "Скасувати",
+    "en": "Cancel"
+  },
+  {
+    "key": "foodDetailCarbs",
+    "uk": "🌾 Вуглеводи",
+    "en": "🌾 Carbs"
+  },
+  {
+    "key": "foodDetailCheckIngredients",
+    "uk": "Перевір назви та грами інгредієнтів.",
+    "en": "Check ingredient names and grams."
+  },
+  {
+    "key": "foodDetailChooseMeal",
+    "uk": "Обери прийом їжі",
+    "en": "Choose a meal"
+  },
+  {
+    "key": "foodDetailDateTimeFormat",
+    "uk": "{day} {month} {year} · {time}",
+    "en": "{day} {month} {year} · {time}"
+  },
+  {
+    "key": "foodDetailEdit",
+    "uk": "Редагувати",
+    "en": "Edit"
+  },
+  {
+    "key": "foodDetailEnergyTitle",
+    "uk": "Енергія",
+    "en": "Energy"
+  },
+  {
+    "key": "foodDetailFat",
+    "uk": "🧈 Жири",
+    "en": "🧈 Fat"
+  },
+  {
+    "key": "foodDetailFavouriteUpdateFailed",
+    "uk": "Не вдалося оновити обране",
+    "en": "Could not update favorites"
+  },
+  {
+    "key": "foodDetailGramsDialogTitle",
+    "uk": "Грами: {name}",
+    "en": "Grams: {name}"
+  },
+  {
+    "key": "foodDetailGramsLabel",
+    "uk": "Грами",
+    "en": "Grams"
+  },
+  {
+    "key": "foodDetailGramsSuffix",
+    "uk": "г",
+    "en": "g"
+  },
+  {
+    "key": "foodDetailIngredientGrams",
+    "uk": "{grams} г",
+    "en": "{grams} g"
+  },
+  {
+    "key": "foodDetailIngredientsSaved",
+    "uk": "Інгредієнти збережено!",
+    "en": "Ingredients saved!"
+  },
+  {
+    "key": "foodDetailIngredientsTitle",
+    "uk": "Інгредієнти",
+    "en": "Ingredients"
+  },
+  {
+    "key": "foodDetailKcalGoal",
+    "uk": "/ {goal} ккал",
+    "en": "/ {goal} kcal"
+  },
+  {
+    "key": "foodDetailKcalValue",
+    "uk": "{value} ккал",
+    "en": "{value} kcal"
+  },
+  {
+    "key": "foodDetailMealBreakfast",
+    "uk": "Сніданок",
+    "en": "Breakfast"
+  },
+  {
+    "key": "foodDetailMealChosenAfterAdd",
+    "uk": "Прийом їжі обирається після натискання «Додати до щоденника».",
+    "en": "Meal is chosen after tapping \"Add to journal\"."
+  },
+  {
+    "key": "foodDetailMealDinner",
+    "uk": "Вечеря",
+    "en": "Dinner"
+  },
+  {
+    "key": "foodDetailMealLunch",
+    "uk": "Обід",
+    "en": "Lunch"
+  },
+  {
+    "key": "foodDetailMealSnack",
+    "uk": "Перекус",
+    "en": "Snack"
+  },
+  {
+    "key": "foodDetailNoIngredientsYet",
+    "uk": "Поки немає інгредієнтів. Натисни «Редагувати», щоб додати.",
+    "en": "No ingredients yet. Tap \"Edit\" to add."
+  },
+  {
+    "key": "foodDetailNoMacroData",
+    "uk": "Немає даних БЖВ для діаграми",
+    "en": "No macro data for the chart"
+  },
+  {
+    "key": "foodDetailNutrientsTitle",
+    "uk": "Поживні речовини",
+    "en": "Nutrients"
+  },
+  {
+    "key": "foodDetailProtein",
+    "uk": "🥩 Білки",
+    "en": "🥩 Protein"
+  },
+  {
+    "key": "foodDetailSave",
+    "uk": "Зберегти",
+    "en": "Save"
+  },
+  {
+    "key": "foodDetailSourceApriCreated",
+    "uk": "Створено в Apri",
+    "en": "Created in Apri"
+  },
+  {
+    "key": "foodDetailSourceCustom",
+    "uk": "Моя страва",
+    "en": "My dish"
+  },
+  {
+    "key": "foodDetailSourceLocal",
+    "uk": "Локальна база",
+    "en": "Local database"
+  },
+  {
+    "key": "foodDetailSourceManual",
+    "uk": "Вручну",
+    "en": "Manual"
+  },
+  {
+    "key": "foodDetailSourceRecipe",
+    "uk": "Рецепт ApriGoal",
+    "en": "ApriGoal recipe"
+  },
+  {
+    "key": "geminiErrorGeneric",
+    "uk": "Щось пішло не так. Спробуй ще раз.",
+    "en": "Something went wrong. Try again."
+  },
+  {
+    "key": "geminiErrorNoNetwork",
+    "uk": "Немає підключення до інтернету.",
+    "en": "No internet connection."
+  },
+  {
+    "key": "geminiErrorRateLimit",
+    "uk": "Забагато запитів. Зачекай хвилину і спробуй ще раз.",
+    "en": "Too many requests. Wait a minute and try again."
+  },
+  {
+    "key": "goalsDelete",
+    "uk": "Видалити",
+    "en": "Delete"
+  },
+  {
+    "key": "goalsEmptyActive",
+    "uk": "Додайте першу ціль (+)",
+    "en": "Add your first goal (+)"
+  },
+  {
+    "key": "goalsEmptyCompleted",
+    "uk": "Немає виконаних",
+    "en": "No completed goals"
+  },
+  {
+    "key": "goalsErrorPrefix",
+    "uk": "Помилка: {error}",
+    "en": "Error: {error}"
+  },
+  {
+    "key": "goalsMarkDone",
+    "uk": "Виконано",
+    "en": "Done"
+  },
+  {
+    "key": "goalsProgress",
+    "uk": "{current} / {target} {unit}",
+    "en": "{current} / {target} {unit}"
+  },
+  {
+    "key": "goalsScreenTitle",
+    "uk": "SMART-цілі",
+    "en": "SMART goals"
+  },
+  {
+    "key": "goalsTabActive",
+    "uk": "Активні",
+    "en": "Active"
+  },
+  {
+    "key": "goalsTabCompleted",
+    "uk": "Виконані",
+    "en": "Completed"
+  },
+  {
+    "key": "monthApril",
+    "uk": "квітня",
+    "en": "April"
+  },
+  {
+    "key": "monthAugust",
+    "uk": "серпня",
+    "en": "August"
+  },
+  {
+    "key": "monthDecember",
+    "uk": "грудня",
+    "en": "December"
+  },
+  {
+    "key": "monthFebruary",
+    "uk": "лютого",
+    "en": "February"
+  },
+  {
+    "key": "monthJanuary",
+    "uk": "січня",
+    "en": "January"
+  },
+  {
+    "key": "monthJuly",
+    "uk": "липня",
+    "en": "July"
+  },
+  {
+    "key": "monthJune",
+    "uk": "червня",
+    "en": "June"
+  },
+  {
+    "key": "monthMarch",
+    "uk": "березня",
+    "en": "March"
+  },
+  {
+    "key": "monthMay",
+    "uk": "травня",
+    "en": "May"
+  },
+  {
+    "key": "monthNovember",
+    "uk": "листопада",
+    "en": "November"
+  },
+  {
+    "key": "monthOctober",
+    "uk": "жовтня",
+    "en": "October"
+  },
+  {
+    "key": "monthSeptember",
+    "uk": "вересня",
+    "en": "September"
+  },
+  {
+    "key": "notificationChannelWater",
+    "uk": "Вода",
+    "en": "Water"
+  },
+  {
+    "key": "notificationChannelWaterDesc",
+    "uk": "Нагадування пити воду",
+    "en": "Reminders to drink water"
+  },
+  {
+    "key": "notificationChannelWeight",
+    "uk": "Вага",
+    "en": "Weight"
+  },
+  {
+    "key": "notificationChannelWeightDesc",
+    "uk": "Щотижневе зважування",
+    "en": "Weekly weigh-in"
+  },
+  {
+    "key": "notificationChannelWorkout",
+    "uk": "Тренування",
+    "en": "Workout"
+  },
+  {
+    "key": "notificationChannelWorkoutDesc",
+    "uk": "Нагадування про тренування",
+    "en": "Workout reminders"
+  },
+  {
+    "key": "notificationTestBody",
+    "uk": "Якщо бачиш це — локальні сповіщення працюють! 🎉",
+    "en": "If you see this — local notifications work! 🎉"
+  },
+  {
+    "key": "notificationTestTitle",
+    "uk": "Тест Aprigoal",
+    "en": "Aprigoal test"
+  },
+  {
+    "key": "notificationWaterBody",
+    "uk": "Не забудь попити води 💧",
+    "en": "Don't forget to drink water 💧"
+  },
+  {
+    "key": "notificationWaterTitle",
+    "uk": "Час води",
+    "en": "Time for water"
+  },
+  {
+    "key": "notificationWeightBody",
+    "uk": "Час зважитись ⚖️",
+    "en": "Time to weigh in ⚖️"
+  },
+  {
+    "key": "notificationWeightTitle",
+    "uk": "Вага",
+    "en": "Weight"
+  },
+  {
+    "key": "notificationWorkoutBody",
+    "uk": "Час розім'ятись 🏋️",
+    "en": "Time to move 🏋️"
+  },
+  {
+    "key": "notificationWorkoutTitle",
+    "uk": "Тренування",
+    "en": "Workout"
+  },
+  {
+    "key": "notificationsDailyAt",
+    "uk": "Щодня {time}",
+    "en": "Daily at {time}"
+  },
+  {
+    "key": "notificationsTestButton",
+    "uk": "Тест сповіщення",
+    "en": "Test notification"
+  },
+  {
+    "key": "notificationsTestSent",
+    "uk": "Надіслано!",
+    "en": "Sent!"
+  },
+  {
+    "key": "notificationsWaterReminder",
+    "uk": "Нагадування про воду",
+    "en": "Water reminder"
+  },
+  {
+    "key": "notificationsWaterTime",
+    "uk": "Час води",
+    "en": "Water time"
+  },
+  {
+    "key": "notificationsWeightMonday",
+    "uk": "Зважування щопонеділка 09:00",
+    "en": "Weigh-in every Monday at 09:00"
+  },
+  {
+    "key": "notificationsWorkoutReminder",
+    "uk": "Нагадування про тренування",
+    "en": "Workout reminder"
+  },
+  {
+    "key": "notificationsWorkoutTime",
+    "uk": "Час тренувань",
+    "en": "Workout time"
+  },
+  {
+    "key": "profileActivityHighSubtitle",
+    "uk": "Інтенсивні тренування 6–7 разів на тиждень.",
+    "en": "Intense workouts 6–7 times per week."
+  },
+  {
+    "key": "profileActivityHighTitle",
+    "uk": "Активний",
+    "en": "Active"
+  },
+  {
+    "key": "profileActivityLightSubtitle",
+    "uk": "Прогулянки, легкі тренування 1–3 рази на тиждень.",
+    "en": "Walks, light workouts 1–3 times per week."
+  },
+  {
+    "key": "profileActivityLightTitle",
+    "uk": "Легкий",
+    "en": "Light"
+  },
+  {
+    "key": "profileActivityModerateSubtitle",
+    "uk": "Тренування 3–5 разів на тиждень.",
+    "en": "Workouts 3–5 times per week."
+  },
+  {
+    "key": "profileActivityModerateTitle",
+    "uk": "Помірний",
+    "en": "Moderate"
+  },
+  {
+    "key": "profileActivitySedentarySubtitle",
+    "uk": "Офіс, тренувань мало або немає.",
+    "en": "Desk job, little or no exercise."
+  },
+  {
+    "key": "profileActivitySedentaryTitle",
+    "uk": "Сидячий",
+    "en": "Sedentary"
+  },
+  {
+    "key": "profileActivityVeryHighSubtitle",
+    "uk": "Двічі на день або фізична робота.",
+    "en": "Twice daily or physical labor."
+  },
+  {
+    "key": "profileActivityVeryHighTitle",
+    "uk": "Спортивний",
+    "en": "Athletic"
+  },
+  {
+    "key": "profileCustomKcalLabel",
+    "uk": "Добова норма калорій, ккал",
+    "en": "Daily calorie target, kcal"
+  },
+  {
+    "key": "profileCustomKcalValidation",
+    "uk": "Вкажіть добову норму калорій (800–8000)",
+    "en": "Enter daily calorie target (800–8000)"
+  },
+  {
+    "key": "profileCustomSave",
+    "uk": "Зберегти",
+    "en": "Save"
+  },
+  {
+    "key": "profileCustomSaved",
+    "uk": "Збережено",
+    "en": "Saved"
+  },
+  {
+    "key": "profileCustomSettingsTitle",
+    "uk": "Власні налаштування",
+    "en": "Custom settings"
+  },
+  {
+    "key": "profileCustomWaterHelper",
+    "uk": "Наприклад 2000 мл",
+    "en": "For example 2000 ml"
+  },
+  {
+    "key": "profileCustomWaterLabel",
+    "uk": "Норма води, мл на день",
+    "en": "Water goal, ml per day"
+  },
+  {
+    "key": "profileCustomWaterValidation",
+    "uk": "Норма води: 500–6000 мл",
+    "en": "Water goal: 500–6000 ml"
+  },
+  {
+    "key": "profileEditEmailHelper",
+    "uk": "Зміна email незабаром у застосунку",
+    "en": "Email change coming soon in the app"
+  },
+  {
+    "key": "profileEditEmailLabel",
+    "uk": "Email",
+    "en": "Email"
+  },
+  {
+    "key": "profileEditNameLabel",
+    "uk": "Ім'я",
+    "en": "Name"
+  },
+  {
+    "key": "profileEditSave",
+    "uk": "Зберегти",
+    "en": "Save"
+  },
+  {
+    "key": "profileEditSaved",
+    "uk": "Збережено",
+    "en": "Saved"
+  },
+  {
+    "key": "profileEditTitle",
+    "uk": "Профіль",
+    "en": "Profile"
+  },
+  {
+    "key": "profileGoalsActivityLevel",
+    "uk": "Рівень активності",
+    "en": "Activity level"
+  },
+  {
+    "key": "profileGoalsBirthDate",
+    "uk": "Дата народження",
+    "en": "Date of birth"
+  },
+  {
+    "key": "profileGoalsCurrentWeight",
+    "uk": "Поточна вага",
+    "en": "Current weight"
+  },
+  {
+    "key": "profileGoalsCurrentWeightDialog",
+    "uk": "Поточна вага (кг)",
+    "en": "Current weight (kg)"
+  },
+  {
+    "key": "profileGoalsEstimatedNorm",
+    "uk": "Орієнтовна норма зараз: {kcal} ккал",
+    "en": "Estimated target now: {kcal} kcal"
+  },
+  {
+    "key": "profileGoalsFemale",
+    "uk": "Жіноча",
+    "en": "Female"
+  },
+  {
+    "key": "profileGoalsGainWeight",
+    "uk": "Набрати вагу",
+    "en": "Gain weight"
+  },
+  {
+    "key": "profileGoalsGender",
+    "uk": "Стать",
+    "en": "Sex"
+  },
+  {
+    "key": "profileGoalsHeight",
+    "uk": "Зріст",
+    "en": "Height"
+  },
+  {
+    "key": "profileGoalsHeightDialog",
+    "uk": "Зріст (см)",
+    "en": "Height (cm)"
+  },
+  {
+    "key": "profileGoalsHeightValue",
+    "uk": "{value} см",
+    "en": "{value} cm"
+  },
+  {
+    "key": "profileGoalsHeightWeight",
+    "uk": "Зріст і вага",
+    "en": "Height and weight"
+  },
+  {
+    "key": "profileGoalsLoseWeight",
+    "uk": "Схуднути",
+    "en": "Lose weight"
+  },
+  {
+    "key": "profileGoalsMainGoal",
+    "uk": "Основна ціль",
+    "en": "Main goal"
+  },
+  {
+    "key": "profileGoalsMaintain",
+    "uk": "Утримати вагу",
+    "en": "Maintain weight"
+  },
+  {
+    "key": "profileGoalsMale",
+    "uk": "Чоловіча",
+    "en": "Male"
+  },
+  {
+    "key": "profileGoalsPickDate",
+    "uk": "Оберіть дату",
+    "en": "Select date"
+  },
+  {
+    "key": "profileGoalsPreferNotSay",
+    "uk": "Не хочу казати",
+    "en": "Prefer not to say"
+  },
+  {
+    "key": "profileGoalsSave",
+    "uk": "Зберегти",
+    "en": "Save"
+  },
+  {
+    "key": "profileGoalsSavedNorm",
+    "uk": "Збережено. Нова норма: {kcal} ккал/день",
+    "en": "Saved. New target: {kcal} kcal/day"
+  },
+  {
+    "key": "profileGoalsTargetWeight",
+    "uk": "Цільова вага",
+    "en": "Target weight"
+  },
+  {
+    "key": "profileGoalsTargetWeightDialog",
+    "uk": "Цільова вага (кг)",
+    "en": "Target weight (kg)"
+  },
+  {
+    "key": "profileGoalsTitle",
+    "uk": "Ціль і параметри",
+    "en": "Goal and parameters"
+  },
+  {
+    "key": "profileGoalsWeightValue",
+    "uk": "{value} кг",
+    "en": "{value} kg"
+  },
+  {
+    "key": "profileNotificationsTitle",
+    "uk": "Поради та сповіщення",
+    "en": "Tips and notifications"
+  },
+  {
+    "key": "recipesCatalogBakedSalmon",
+    "uk": "Лосось запечений",
+    "en": "Baked salmon"
+  },
+  {
+    "key": "recipesCatalogBorscht",
+    "uk": "Борщ український",
+    "en": "Ukrainian borscht"
+  },
+  {
+    "key": "recipesCatalogBuckwheatVeg",
+    "uk": "Гречка з овочами",
+    "en": "Buckwheat with vegetables"
+  },
+  {
+    "key": "recipesCatalogCaesarSalad",
+    "uk": "Салат Цезар",
+    "en": "Caesar salad"
+  },
+  {
+    "key": "recipesCatalogCheeseVarenyky",
+    "uk": "Вареники з сиром",
+    "en": "Cheese varenyky"
+  },
+  {
+    "key": "recipesCatalogChickenBulgur",
+    "uk": "Куряча грудка з булгуром",
+    "en": "Chicken breast with bulgur"
+  },
+  {
+    "key": "recipesCatalogGrilledChicken",
+    "uk": "Куряча грудка гриль",
+    "en": "Grilled chicken breast"
+  },
+  {
+    "key": "recipesCatalogKcalTime",
+    "uk": "{kcal} ккал · {time}",
+    "en": "{kcal} kcal · {time}"
+  },
+  {
+    "key": "recipesCatalogOatmealBerries",
+    "uk": "Вівсянка з ягодами",
+    "en": "Oatmeal with berries"
+  },
+  {
+    "key": "recipesCatalogSyrniki",
+    "uk": "Сирники з йогуртом",
+    "en": "Syrniki with yogurt"
+  },
+  {
+    "key": "recipesCatalogVeggieOmelet",
+    "uk": "Омлет з овочами",
+    "en": "Vegetable omelet"
+  },
+  {
+    "key": "recipesComingSoon",
+    "uk": "Рецепт буде доступний незабаром",
+    "en": "Recipe will be available soon"
+  },
+  {
+    "key": "recipesFavourites",
+    "uk": "Улюблені",
+    "en": "Favorites"
+  },
+  {
+    "key": "recipesFilterAll",
+    "uk": "Все",
+    "en": "All"
+  },
+  {
+    "key": "recipesFilterDishes",
+    "uk": "Страви",
+    "en": "Dishes"
+  },
+  {
+    "key": "recipesFilterMine",
+    "uk": "Мої",
+    "en": "Mine"
+  },
+  {
+    "key": "recipesFilterProducts",
+    "uk": "Продукти",
+    "en": "Products"
+  },
+  {
+    "key": "recipesFrequentSearches",
+    "uk": "Найчастіші запити",
+    "en": "Frequent searches"
+  },
+  {
+    "key": "recipesNothingFound",
+    "uk": "Нічого не знайдено",
+    "en": "Nothing found"
+  },
+  {
+    "key": "recipesRecentSearches",
+    "uk": "Недавні пошуки",
+    "en": "Recent searches"
+  },
+  {
+    "key": "recipesScreenTitle",
+    "uk": "Харчування",
+    "en": "Nutrition"
+  },
+  {
+    "key": "recipesSearchHint",
+    "uk": "Шукати продукти, страви...",
+    "en": "Search products, dishes..."
+  },
+  {
+    "key": "recipesTabMyDishes",
+    "uk": "Мої страви",
+    "en": "My dishes"
+  },
+  {
+    "key": "recipesTabRecipes",
+    "uk": "Рецепти",
+    "en": "Recipes"
+  }
+]
