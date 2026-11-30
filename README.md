@@ -7,6 +7,12 @@ daily AI "Vision of the Day" with personal recommendations.
 *Фітнес-додаток на Flutter з AI-помічником Apri (Gemini): щоденник харчування з українською базою
 продуктів, цілі, прогрес і щоденна «Візія Дня» з персональними порадами. Дипломний проєкт.*
 
+## Demo
+
+https://github.com/SaychukAndriy/ApriGoal/raw/main/docs/demo.mp4
+
+▶️ [Watch the demo video (docs/demo.mp4)](docs/demo.mp4)
+
 ## Features
 
 - **Apri, the AI assistant** (Gemini 2.5 Flash): chat with voice input, daily "Vision of the Day"
